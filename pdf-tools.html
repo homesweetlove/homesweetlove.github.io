@@ -7,7 +7,7 @@
 .pdf-card h2{margin:0 0 8px}.pdf-card p{color:var(--muted);font-size:.87rem;line-height:1.7}.pdf-drop{display:block;border:2px dashed var(--line);border-radius:15px;padding:28px 15px;text-align:center;cursor:pointer;margin:18px 0;background:var(--surface-solid)}
 .pdf-drop:focus-within,.pdf-drop:hover{border-color:var(--accent)}.pdf-drop input{width:100%;max-width:240px;font-size:.78rem}.pdf-list{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
 .pdf-list li{display:flex;align-items:center;gap:6px;padding:10px;border:1px solid var(--line);border-radius:10px;min-width:0}.pdf-list span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.82rem}.pdf-list button{border:1px solid var(--line);border-radius:7px;background:var(--surface-solid);color:var(--ink);padding:4px 8px;cursor:pointer}
-.pdf-card button:disabled{opacity:.5;cursor:not-allowed}.pdf-status{min-height:40px;white-space:pre-wrap;overflow-wrap:anywhere}.pdf-note{margin-top:30px;color:var(--muted);font-size:.82rem;line-height:1.8}.pdf-card .primary-button{margin-top:8px}
+.pdf-order-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}.pdf-order-help{font-size:.78rem;margin:6px 0;color:var(--muted)}.pdf-list li{position:relative}.pdf-list .pdf-grip{flex:0 0 36px;min-height:36px;padding:2px;touch-action:none;cursor:grab;font-size:1.2rem;line-height:1;user-select:none;-webkit-user-select:none}.pdf-list .pdf-grip:active{cursor:grabbing}.pdf-list .pdf-grip:disabled{cursor:not-allowed}.pdf-list li.is-dragging{opacity:.45}.pdf-list li.drop-before::before,.pdf-list li.drop-after::after{content:"";position:absolute;left:0;right:0;height:3px;background:var(--accent);border-radius:2px;pointer-events:none}.pdf-list li.drop-before::before{top:-6px}.pdf-list li.drop-after::after{bottom:-6px}.pdf-list button:focus-visible,.pdf-order-actions button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.pdf-list .pdf-grip{color:var(--muted)}.pdf-list li span{overflow-wrap:anywhere;white-space:normal}.pdf-order-status{font-size:.78rem;color:var(--muted);min-height:1.4em;margin:4px 0}.pdf-card button:disabled{opacity:.5;cursor:not-allowed}.pdf-status{min-height:40px;white-space:pre-wrap;overflow-wrap:anywhere}.pdf-note{margin-top:30px;color:var(--muted);font-size:.82rem;line-height:1.8}.pdf-card .primary-button{margin-top:8px}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js" defer></script>
@@ -15,7 +15,7 @@
 <main class="pdf-tools"><p class="kicker">WORK DESK / PDF</p><h1>PDF 도구</h1><p class="lead">변환과 병합은 브라우저 안에서 진행되며 파일이 서버로 업로드되지 않습니다.</p>
 <div class="pdf-grid">
 <section class="pdf-card"><p class="panel-kicker">01 / CONVERT</p><h2>PPTX → PDF</h2><p>슬라이드의 기본 텍스트, 이미지 및 배경을 PDF로 만듭니다. 복잡한 차트, 도형, 표, 특수 글꼴과 애니메이션은 원본과 다를 수 있습니다.</p><label class="pdf-drop" for="pptx-file">PPTX 파일 선택<input id="pptx-file" type="file" accept=".pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation"></label><button class="primary-button" id="pptx-go">PDF로 변환</button><p class="pdf-status" id="pptx-status" role="status"></p></section>
-<section class="pdf-card"><p class="panel-kicker">02 / MERGE</p><h2>PDF 합치기</h2><p>PDF 여러 개를 추가하고 ↑ ↓ 버튼으로 순서를 조정한 뒤 하나의 PDF로 저장하세요. 암호로 보호된 PDF는 지원하지 않습니다.</p><label class="pdf-drop" for="pdf-files">PDF 여러 개 선택<input id="pdf-files" type="file" accept=".pdf,application/pdf" multiple></label><ol class="pdf-list" id="pdf-list" aria-label="병합 순서"></ol><button class="secondary-button" id="pdf-clear">목록 비우기</button> <button class="primary-button" id="pdf-go">PDF 병합하기</button><p class="pdf-status" id="pdf-status" role="status"></p></section>
+<section class="pdf-card"><p class="panel-kicker">02 / MERGE</p><h2>PDF 합치기</h2><p>PDF 여러 개를 추가하고 목록을 끌어서 순서를 바꾼 뒤 하나의 PDF로 저장하세요. ↑ ↓ 버튼으로도 이동할 수 있습니다. 암호로 보호된 PDF는 지원하지 않습니다.</p><label class="pdf-drop" for="pdf-files">PDF 여러 개 선택<input id="pdf-files" type="file" accept=".pdf,application/pdf" multiple></label><p class="pdf-order-help" id="pdf-order-help">왼쪽 ⋮⋮ 손잡이를 끌어서 원하는 위치에 놓으세요. 순서대로 병합됩니다.</p><ol class="pdf-list" id="pdf-list" aria-label="병합 순서" aria-describedby="pdf-order-help"></ol><p class="pdf-order-status" id="pdf-order-status" role="status" aria-live="polite"></p><div class="pdf-order-actions"><button type="button" class="secondary-button" id="pdf-reverse" disabled>⇅ 순서 뒤집기</button><button type="button" class="secondary-button" id="pdf-clear" disabled>목록 비우기</button></div><button class="primary-button" id="pdf-go">PDF 병합하기</button><p class="pdf-status" id="pdf-status" role="status"></p></section>
 </div><p class="pdf-note">PPTX의 복잡한 레이아웃을 원본과 똑같이 보존해야 하는 경우 PowerPoint 또는 LibreOffice의 PDF 내보내기를 사용하세요. 이 도구는 기본적인 슬라이드를 빠르게 변환하는 간편 모드입니다. 처리 중에는 탭을 닫지 마세요.</p></main>
 <script>
 'use strict';
@@ -23,10 +23,52 @@ const $=id=>document.getElementById(id), files=[];
 function save(bytes,name){const blob=new Blob([bytes],{type:'application/pdf'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000)}
 const safeName=s=>s.replace(/\.pptx$/i,'').replace(/[\\/:*?"<>|]/g,'_');
 function ready(){if(!window.PDFLib||!window.JSZip)throw Error('PDF 라이브러리를 불러오지 못했습니다. 인터넷 연결을 확인하세요.')}
-function renderList(){$('pdf-list').replaceChildren();files.forEach((f,i)=>{const li=document.createElement('li'),name=document.createElement('span');name.textContent=(i+1)+'. '+f.name;li.append(name);[['↑',i>0,()=>{[files[i-1],files[i]]=[files[i],files[i-1]];renderList()}],['↓',i<files.length-1,()=>{[files[i+1],files[i]]=[files[i],files[i+1]];renderList()}],['×',true,()=>{files.splice(i,1);renderList()}]].forEach(([label,enabled,fn])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=!enabled;b.setAttribute('aria-label',label+' '+f.name);b.onclick=fn;li.append(b)});$('pdf-list').append(li)})}
-$('pdf-files').addEventListener('change',e=>{for(const f of e.target.files){if(!/\.pdf$/i.test(f.name)){continue}files.push(f)}e.target.value='';renderList()});
-$('pdf-clear').onclick=()=>{files.length=0;renderList();$('pdf-status').textContent=''};
-$('pdf-go').onclick=async()=>{const b=$('pdf-go'),s=$('pdf-status');if(!files.length){s.textContent='PDF 파일을 먼저 추가하세요.';return}b.disabled=true;s.textContent='병합 중…';try{ready();const out=await PDFLib.PDFDocument.create();for(let i=0;i<files.length;i++){s.textContent=(i+1)+' / '+files.length+' 처리 중…';const data=await files[i].arrayBuffer();const src=await PDFLib.PDFDocument.load(data);const pages=await out.copyPages(src,src.getPageIndices());pages.forEach(p=>out.addPage(p))}save(await out.save(),'merged.pdf');s.textContent='병합 완료: '+out.getPageCount()+'페이지'}catch(e){s.textContent='병합 실패: '+e.message}finally{b.disabled=false}};
+let merging=false, drag=null;
+function moveFile(list,from,to,after=false){
+  if(!Number.isInteger(from)||!Number.isInteger(to)||from<0||to<0||from>=list.length||to>=list.length||from===to)return from;
+  let destination=to+(after?1:0)-(from<to?1:0);
+  const item=list.splice(from,1)[0];list.splice(destination,0,item);return destination;
+}
+function announceOrder(message){$('pdf-order-status').textContent=message}
+function clearDrop(){for(const row of $('pdf-list').children)row.classList.remove('drop-before','drop-after')}
+function endDrag(e,commit){
+  if(!drag||e.pointerId!==drag.pointerId)return;
+  const d=drag;drag=null;clearDrop();d.row.classList.remove('is-dragging');
+  if(d.handle.hasPointerCapture(e.pointerId))d.handle.releasePointerCapture(e.pointerId);
+  if(commit&&!merging&&d.target!==null){const name=files[d.from].name;const destination=moveFile(files,d.from,d.target,d.after);renderList(destination,'grip');announceOrder(name+' — '+(destination+1)+'번째 위치로 이동')}
+}
+function startDrag(e,i,row,handle){
+  if(merging||files.length<2||!e.isPrimary||e.button!==0)return;
+  e.preventDefault();handle.focus();drag={pointerId:e.pointerId,from:i,row,handle,target:null,after:false};
+  row.classList.add('is-dragging');handle.setPointerCapture(e.pointerId);
+}
+function updateDrag(e){
+  if(!drag||drag.pointerId!==e.pointerId)return;clearDrop();
+  const target=document.elementFromPoint(e.clientX,e.clientY)?.closest('#pdf-list > li');
+  if(!target||target===drag.row){drag.target=null;return}
+  const rect=target.getBoundingClientRect();drag.target=Number(target.dataset.index);drag.after=e.clientY>rect.top+rect.height/2;
+  target.classList.add(drag.after?'drop-after':'drop-before');
+  if(e.clientY<70)window.scrollBy(0,-18);else if(e.clientY>window.innerHeight-70)window.scrollBy(0,18);
+}
+function renderList(focusIndex=-1,focusAction=''){
+  $('pdf-list').replaceChildren();
+  files.forEach((f,i)=>{
+    const li=document.createElement('li'),name=document.createElement('span'),grip=document.createElement('button');
+    li.dataset.index=String(i);grip.type='button';grip.className='pdf-grip';grip.textContent='⋮⋮';grip.dataset.action='grip';grip.disabled=merging||files.length<2;grip.setAttribute('aria-label',f.name+' 순서 변경 손잡이 (위·아래 화살표 키로도 이동)');grip.title='끌어서 순서 변경';
+    grip.addEventListener('pointerdown',e=>startDrag(e,i,li,grip));grip.addEventListener('pointermove',updateDrag);grip.addEventListener('pointerup',e=>endDrag(e,true));grip.addEventListener('pointercancel',e=>endDrag(e,false));grip.addEventListener('lostpointercapture',e=>endDrag(e,false));
+    grip.addEventListener('keydown',e=>{if(merging||!['ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();const to=i+(e.key==='ArrowUp'?-1:1);if(to<0||to>=files.length)return;const dest=moveFile(files,i,to,to>i);renderList(dest,'grip');announceOrder(f.name+' — '+(dest+1)+'번째 위치로 이동')});
+    name.textContent=(i+1)+'. '+f.name;li.append(grip,name);
+    [['↑','up',i>0,()=>{const dest=moveFile(files,i,i-1);renderList(dest,'up');announceOrder(f.name+' — '+(dest+1)+'번째 위치로 이동')}],['↓','down',i<files.length-1,()=>{const dest=moveFile(files,i,i+1,true);renderList(dest,'down');announceOrder(f.name+' — '+(dest+1)+'번째 위치로 이동')}],['×','remove',true,()=>{files.splice(i,1);renderList(Math.min(i,files.length-1),'remove');if(!files.length)$('pdf-files').focus();announceOrder(f.name+' 삭제됨')}]].forEach(([label,action,enabled,fn])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.dataset.action=action;b.disabled=merging||!enabled;b.setAttribute('aria-label',({up:'위로 이동',down:'아래로 이동',remove:'삭제'})[action]+' '+f.name);b.onclick=()=>{if(!merging)fn()};li.append(b)});
+    $('pdf-list').append(li)
+  });
+  $('pdf-reverse').disabled=merging||files.length<2;$('pdf-clear').disabled=merging||!files.length;$('pdf-go').disabled=merging;$('pdf-files').disabled=merging;
+  if(focusIndex>=0){const row=$('pdf-list').children[focusIndex],button=row?.querySelector('[data-action="'+focusAction+'"]');if(button&&!button.disabled)button.focus();else row?.querySelector('button:not(:disabled)')?.focus()}
+}
+$('pdf-files').addEventListener('change',e=>{if(merging)return;let count=0;for(const f of e.target.files){if(!/\.pdf$/i.test(f.name))continue;files.push(f);count++}e.target.value='';renderList();if(count)announceOrder(count+'개 추가 · 총 '+files.length+'개')});
+$('pdf-reverse').onclick=()=>{if(merging||files.length<2)return;files.reverse();renderList();announceOrder('전체 '+files.length+'개 파일의 순서를 뒤집었습니다.')};
+$('pdf-clear').onclick=()=>{if(merging)return;files.length=0;renderList();$('pdf-status').textContent='';announceOrder('목록을 비웠습니다.');$('pdf-files').focus()};
+$('pdf-go').onclick=async()=>{const s=$('pdf-status');if(merging)return;if(!files.length){s.textContent='PDF 파일을 먼저 추가하세요.';return}if(drag)endDrag({pointerId:drag.pointerId},false);const queue=files.slice();merging=true;renderList();s.textContent='병합 중…';try{ready();const out=await PDFLib.PDFDocument.create();for(let i=0;i<queue.length;i++){s.textContent=(i+1)+' / '+queue.length+' 처리 중…';const data=await queue[i].arrayBuffer();const src=await PDFLib.PDFDocument.load(data);const pages=await out.copyPages(src,src.getPageIndices());pages.forEach(p=>out.addPage(p))}save(await out.save(),'merged.pdf');s.textContent='병합 완료: '+out.getPageCount()+'페이지'}catch(e){s.textContent='병합 실패: '+e.message}finally{merging=false;renderList()}};
+renderList();
 const tag=(node,local)=>node&&[...node.getElementsByTagName('*')].filter(n=>n.localName===local);
 const first=(node,local)=>tag(node,local)[0];
 const attr=(node,k,def='')=>node?.getAttribute(k)??def;
