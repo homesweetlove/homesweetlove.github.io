@@ -15,6 +15,7 @@ A lightweight, bilingual portfolio of verified engineering work, open-source pro
 | [Labs & tools](labs.html) | Android apps, web demos, writing tools, coursework and bilingual IT news |
 | [Resume](resume.html) · [CV](cv.html) | Concise and extended engineering background |
 | [Browser tools](tools.html) | Local-first document and text utilities |
+| [Study Notes](notes/) | Keyboard-first course notes, local browser storage, preview, PDF print, DOCX, Markdown and JSON backup |
 
 ## Accurate project status
 
@@ -45,3 +46,5 @@ The productivity utilities run in the browser; read their individual pages befor
 - `PROFILE_README.md` — snapshot of the separate [GitHub profile README](https://github.com/homesweetlove/homesweetlove)
 
 Last portfolio-content review: **November 16, 2026**.
+
+Study Notes stores data in localStorage on the current browser, not in GitHub. Export JSON regularly; there is no automatic cross-device sync. DOCX export preserves basic document text and headings, not embedded images or rich formatting.
