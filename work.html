@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
-<title>대표 사례 · homesweetlove</title>
+<title data-en="Case studies · homesweetlove">대표 사례 · homesweetlove</title>
 <meta name="description" content="기술적 문제 정의, 설계 선택, 검증과 한계를 정리한 개발 사례">
 <link rel="canonical" href="https://homesweetlove.github.io/work.html">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=14">
-<link rel="stylesheet" href="assets/home.css?v=8">
+<link rel="stylesheet" href="assets/home.css?v=9">
 <script src="assets/i18n.js?v=1"></script>
 <script>try{if(localStorage.getItem('skin')==='mac')document.documentElement.dataset.skin='mac';var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')</script>
 </head>
@@ -28,6 +28,7 @@
     <a href="index.html" class="nav-logo">homesweetlove</a>
     <ul class="nav-links"><li><a href="work.html#semg" data-en="Research">연구</a></li><li><a href="labs.html" data-en="Labs">실험실</a></li><li><a href="resume.html" data-en="Resume">이력서</a></li><li><a href="index.html#contact" data-en="Contact">연락</a></li></ul>
     <div class="nav-actions">
+      <button class="icon-btn lang-toggle" type="button">EN</button>
       <button id="theme-toggle" class="icon-btn" aria-label="테마 전환" data-en-aria-label="Toggle theme">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -43,90 +44,109 @@
 <main>
 <div class="wrap">
 <header class="page-head">
-<h1 class="blk-title" data-words>기능보다 판단을 보여주는 프로젝트</h1>
-<p class="blk-intro" data-rv>무엇을 만들었는지뿐 아니라 왜 그 방식을 선택했고, 무엇을 검증했으며, 어디까지가 아직 미검증인지 기록합니다.</p>
+<h1 class="blk-title" data-words data-en="Engineering case studies">연구와 개발 사례</h1>
+<p class="blk-intro" data-rv data-en="Explore model diagnostics, CPU scheduling and mobile software through experiments and source code.">모델 진단, CPU 스케줄링, 모바일 앱을 실험 결과와 코드로 소개합니다.</p>
+<p class="more"><a href="#torchclinic">TorchClinic</a><a href="#ramflow-linux">Linux</a><a href="#ramflow">Windows</a><a href="#semg">sEMG</a><a href="#triage">Triage</a><a href="#luma">Luma</a><a href="#subject-japan">Subject Japan</a></p>
 </header>
-<section class="detail-panel" data-rv id="ramflow"><p class="detail-meta">시스템 · 소스 공개 · 2026-11-10 측정</p>
-<h2>RamFlow — 자원 경쟁 속에서 현재 사용하는 작업의 응답 보호</h2>
-<p>백그라운드 작업이 CPU·메모리를 함께 사용하면 검색 입력이나 코드 완성이 늦어질 수 있습니다. RamFlow는 사용자가 지정한 배경 작업이 자원을 양보하도록 우선순위를 조정하고, 현재 사용하는 앱의 응답을 보호합니다.</p>
-<div class="detail-metric"><strong>45–49% 감소</strong><span>Chrome·VS Code 재현 작업의 p95 지연 중앙값</span></div>
-<div class="detail-metric"><strong>4개 기능 · 각 5/5 개선</strong><span>앱별 새 세션 5개에서 미사용/사용 교차 비교</span></div>
-<h3>문제에서 구현으로</h3>
-<p>초기 실험에서는 Working Set을 줄이는 것만으로 전경 작업의 성능 이득을 확인하지 못했습니다. 이후 회수량보다 전경 응답을 목표로 삼아 배경 제어·작업 큐·도구 자체의 상주 비용을 개선했습니다.</p>
+<section class="detail-panel" data-rv id="torchclinic">
+<p class="detail-meta">Python · PyTorch · v0.1.0</p>
+<h2>TorchClinic</h2>
+<p data-en="Which operation is worth optimizing first? TorchClinic measures time, memory and activations by module. It tests selected changes on a copy of the model to estimate their effect.">모델이 느릴 때 어떤 연산부터 바꾸는 게 좋을까요? TorchClinic은 모듈별 실행 시간과 메모리, 활성값을 측정합니다. 일부 최적화는 복제한 모델에 먼저 적용해 전후 성능을 비교합니다.</p>
+<p data-en="On one NVIDIA GB10 across eight architectures, the detector found 90% of injected bottlenecks costing at least 10% of runtime. It flagged none of 197 harmless cases.">NVIDIA GB10 한 대에서 모델 구조 8종을 평가했습니다. 전체 실행 시간의 10% 이상을 차지하도록 삽입한 병목의 90%를 탐지했고, 성능 영향이 없는 대조 사례 197건에서 오탐은 없었습니다.</p>
+<p class="detail-note" data-en="Hooks add overhead and can disable fused Transformer paths. Detection performance on other hardware remains unverified.">측정용 훅 자체에 비용이 들며 일부 Transformer 융합 경로가 비활성화됩니다. 다른 장비에서의 탐지 성능은 아직 확인하지 않았습니다.</p>
+<p><a class="detail-link" href="https://github.com/homesweetlove/torchclinic#quick-start" data-en="Quick start ↗">실행 예제 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/torchclinic/blob/main/docs/technical_report.md" data-en="Technical report ↗">기술 보고서 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/torchclinic/releases/tag/v0.1.0" data-en="Raw measurements ↗">원본 측정값 ↗</a></p>
+</section>
+<section class="detail-panel" data-rv id="ramflow-linux">
+<p class="detail-meta">Rust · Linux · cgroup v2</p>
+<h2>RamFlow Linux</h2>
+<p data-en="The controller measures time spent waiting for a CPU, then checks cgroups and sessions to choose between task and session priorities. It rolls back changes that do not help.">포그라운드 작업이 CPU 실행을 기다린 시간을 측정하고, CPU cgroup과 세션 구성을 확인해 우선순위를 바꿀 범위를 정합니다. 효과가 없으면 이전 설정을 복원합니다.</p>
+<p data-en="One Hyper-V host ran eight configurations combining 2, 4, 6 or 8 vCPUs with two cgroup contexts. We recorded 38,400 Chrome search and sort operations in 160 paired blocks.">Hyper-V 호스트 한 대에서 2·4·6·8 vCPU와 두 가지 cgroup 구성을 조합했습니다. 160개 대응 블록에서 Chrome 검색·정렬 작업을 38,400회 측정했습니다.</p>
+<p class="detail-note" data-en="Under synthetic contention, median block-level p95 latency fell 83.5–86.7% relative to no intervention. Background throughput fell 0.8–9.6%. The 38,400 operations are repeated measurements within blocks.">합성 부하에서 제어를 끈 조건과 비교해 블록별 p95 지연의 중앙값은 83.5~86.7%, 백그라운드 처리량은 0.8~9.6% 감소했습니다. 38,400회는 개별 동작 측정 횟수입니다.</p>
+<p><a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Linux" data-en="Source ↗">소스 코드 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Linux/blob/main/docs/evidence/2026-11-26-cgroup-scaling/README.md" data-en="Study and data ↗">실험 설계와 원자료 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Linux/actions/workflows/ci.yml" data-en="Tests ↗">자동 검사 ↗</a></p>
+</section>
+<section class="detail-panel" data-rv id="ramflow"><p class="detail-meta" data-en="Systems · Public source · Measured November 10, 2026">시스템 · 소스 공개 · 2026-11-10 측정</p>
+<h2 data-en="RamFlow Windows — Keeping the active app responsive">RamFlow Windows — 자원 경쟁 속에서 현재 사용하는 작업의 응답 보호</h2>
+<p data-en="Search and code completion slow down when background tasks compete for CPU and memory. RamFlow adjusts the priorities of jobs the user selects and restores them when contention ends.">백그라운드 작업이 CPU·메모리를 함께 사용하면 검색 입력이나 코드 완성이 늦어질 수 있습니다. RamFlow는 사용자가 지정한 배경 작업이 자원을 양보하도록 우선순위를 조정하고, 현재 사용하는 앱의 응답을 보호합니다.</p>
+<div class="detail-metric"><strong data-en="45–49% lower">45–49% 감소</strong><span data-en="Median of block-level p95 latencies in Chrome and VS Code">Chrome·VS Code 재현 작업의 p95 지연 중앙값</span></div>
+<div class="detail-metric"><strong data-en="5 of 5 blocks">4개 기능 · 각 5/5 개선</strong><span data-en="Each of four operations improved in all five paired sessions per app">앱별 새 세션 5개에서 미사용/사용 교차 비교</span></div>
+<h3 data-en="From memory use to response time">문제에서 구현으로</h3>
+<p data-en="Early experiments found no clear foreground benefit from reducing working sets alone. I changed the target to response time and built explicit controls for background jobs.">초기 실험에서는 Working Set을 줄이는 것만으로 전경 작업의 성능 이득을 확인하지 못했습니다. 이후 회수량보다 전경 응답을 목표로 삼아 배경 제어·작업 큐·도구 자체의 상주 비용을 개선했습니다.</p>
 <div class="detail-grid">
-<div class="detail-mini"><h3>01 · 명시적 배경 제어</h3><p>양보 가능한 실행 파일을 사용자가 지정하면 CPU·메모리 우선순위와 EcoQoS를 조정합니다. 전경·시스템·화이트리스트·신원 불명 대상 보호를 유지하고 설정 변경·일시정지·종료 때 원래 값을 복원합니다.</p></div>
-<div class="detail-mini"><h3>02 · 메모리를 고려한 큐</h3><p>예약 여유와 작업의 예상 메모리, Commit 기준을 통과한 작업부터 실행합니다. 기본 동시 실행은 1개이며 대기 작업을 취소할 수 있습니다.</p></div>
-<div class="detail-mini"><h3>03 · 경량 트레이</h3><p>창을 닫으면 준비가 확인된 별도 트레이로 전환하고 WPF를 종료합니다. 동일 엔진과 실행 중인 작업을 유지하며, 다시 연 UI는 기존 설정을 읽습니다.</p></div>
-<div class="detail-mini"><h3>04 · 복귀 비용 보호</h3><p>가용 RAM이 1GiB 이상이면 Working Set 강제 축소를 보류합니다. 실제 변경 직전 전경과 프로세스 신원을 다시 확인하고, 원래 설정을 저널에 기록해 복원합니다.</p></div>
+<div class="detail-mini"><h3 data-en="01 · Background control">01 · 명시적 배경 제어</h3><p data-en="Users select which executables may yield CPU and memory priority or use EcoQoS. Foreground and protected processes are excluded.">양보 가능한 실행 파일을 사용자가 지정하면 CPU·메모리 우선순위와 EcoQoS를 조정합니다. 전경·시스템·화이트리스트·신원 불명 대상 보호를 유지하고 설정 변경·일시정지·종료 때 원래 값을 복원합니다.</p></div>
+<div class="detail-mini"><h3 data-en="02 · Admission control">02 · 메모리를 고려한 큐</h3><p data-en="Jobs start when the memory reserve, estimated memory needs and commit limits allow. The default concurrency is one.">예약 여유와 작업의 예상 메모리, Commit 기준을 통과한 작업부터 실행합니다. 기본 동시 실행은 1개이며 대기 작업을 취소할 수 있습니다.</p></div>
+<div class="detail-mini"><h3 data-en="03 · Tray mode">03 · 경량 트레이</h3><p data-en="Closing the WPF window hands control to a lightweight tray after a readiness check. The engine and running jobs stay active.">창을 닫으면 준비가 확인된 별도 트레이로 전환하고 WPF를 종료합니다. 동일 엔진과 실행 중인 작업을 유지하며, 다시 연 UI는 기존 설정을 읽습니다.</p></div>
+<div class="detail-mini"><h3 data-en="04 · Restoration">04 · 복귀 비용 보호</h3><p data-en="RamFlow defers forced trimming when at least 1 GiB is available. It checks process identity and focus before changes and journals the previous settings.">가용 RAM이 1GiB 이상이면 Working Set 강제 축소를 보류합니다. 실제 변경 직전 전경과 프로세스 신원을 다시 확인하고, 원래 설정을 저널에 기록해 복원합니다.</p></div>
 </div>
-<h3>실제 앱에서 무엇을 검증했나</h3>
-<p>단일 PC에서 합성 배경 CPU·메모리 경쟁 부하를 고정하고, 실제 Chrome의 생성 대시보드와 VS Code의 생성 TypeScript 문서를 앱별 5개 새 세션으로 교차 비교했습니다. 각 조건·기능별 30회 측정한 p95를 계산한 뒤 블록 5개의 중앙값을 구했습니다.</p>
-<div class="detail-results" role="region" aria-label="RamFlow 기능별 측정 결과" tabindex="0"><table><caption>미사용 대비 사용: 블록별 p95 중앙값</caption><thead><tr><th scope="col">재현 작업</th><th scope="col">미사용</th><th scope="col">사용</th><th scope="col">지연 감소</th></tr></thead><tbody>
-<tr><th scope="row">Chrome 검색 → 렌더링 경계</th><td>88.15ms</td><td>48.14ms</td><td>45.4%</td></tr>
-<tr><th scope="row">Chrome 정렬 → 렌더링 경계</th><td>88.56ms</td><td>48.95ms</td><td>44.7%</td></tr>
-<tr><th scope="row">VS Code 편집 → 코드 완성 API</th><td>99.36ms</td><td>50.52ms</td><td>49.2%</td></tr>
-<tr><th scope="row">VS Code 편집 → 저장 API</th><td>62.46ms</td><td>31.60ms</td><td>49.4%</td></tr>
+<h3 data-en="Measuring application latency">실제 앱에서 무엇을 검증했나</h3>
+<p data-en="On one PC with synthetic CPU and memory contention, I tested a generated Chrome dashboard and TypeScript file in VS Code. Each app used five fresh paired sessions. The table reports the median across blocks of p95 values from 30 operations per condition.">단일 PC에서 합성 배경 CPU·메모리 경쟁 부하를 고정하고, 실제 Chrome의 생성 대시보드와 VS Code의 생성 TypeScript 문서를 앱별 5개 새 세션으로 교차 비교했습니다. 각 조건·기능별 30회 측정한 p95를 계산한 뒤 블록 5개의 중앙값을 구했습니다.</p>
+<div class="detail-results" role="region" aria-label="RamFlow 기능별 측정 결과" tabindex="0" data-en-aria-label="RamFlow Windows results by operation"><table><caption data-en="Median of the five block-level p95 values">미사용 대비 사용: 블록별 p95 중앙값</caption><thead><tr><th scope="col" data-en="Operation">재현 작업</th><th scope="col" data-en="Off">미사용</th><th scope="col" data-en="On">사용</th><th scope="col" data-en="Reduction">지연 감소</th></tr></thead><tbody>
+<tr><th scope="row" data-en="Chrome search → render boundary">Chrome 검색 → 렌더링 경계</th><td>88.15ms</td><td>48.14ms</td><td>45.4%</td></tr>
+<tr><th scope="row" data-en="Chrome sort → render boundary">Chrome 정렬 → 렌더링 경계</th><td>88.56ms</td><td>48.95ms</td><td>44.7%</td></tr>
+<tr><th scope="row" data-en="VS Code edit → completion API">VS Code 편집 → 코드 완성 API</th><td>99.36ms</td><td>50.52ms</td><td>49.2%</td></tr>
+<tr><th scope="row" data-en="VS Code edit → save API">VS Code 편집 → 저장 API</th><td>62.46ms</td><td>31.60ms</td><td>49.4%</td></tr>
 </tbody></table></div>
-<figure class="detail-figure"><img src="assets/ramflow/real-apps-comparison.png" width="1980" height="1350" loading="lazy" alt="Chrome 검색·정렬과 VS Code 코드 완성·저장에서 미사용/사용을 비교한 그래프. 네 기능 모두 5개 대응 블록에서 p95 지연이 감소했습니다."><figcaption>각 점은 30회 작업의 p95, 선은 같은 앱 세션의 대응 쌍입니다.</figcaption></figure>
-<p class="detail-note">전경 응답에 자원을 양보한 배경 부하의 처리량은 약 60% 감소했습니다. 20개 조건·1,200개 기능 작업의 결과 정확성과 변경한 자원 설정의 원복을 확인했습니다. 이 성능 비교는 배경 우선순위 제어와 실제 Core·트레이를 사용했으며, 작업 큐와 강제 Working Set 축소는 사용하지 않았습니다.</p>
-<h3>도구 자체의 상주 비용도 줄이다</h3>
-<p>최신 UI→트레이 전환 측정에서는 UI 부분의 전용 메모리가 <strong>55.27→12.57MiB</strong>로 줄었고 동일 엔진이 유지됐습니다. 이전 0.3.3→0.3.4 자체 측정에서는 최대 상주 메모리 중앙값 347.6→165.0MiB, 전용 메모리 263.5→80.6MiB를 기록했습니다. 서로 다른 비교의 UI 프로세스 측정값은 별도로 보존했습니다.</p>
-<h3>검증 자료</h3>
-<p>Windows API·IPC·실제 큐 자식 실행 218개 assertion, 저장소 26개, 독립 관찰기 38개, 기존 Python 70개 검증을 통과했습니다. 개인 프로필·문서 없이 테스트용 앱 세션과 생성 파일만 사용했습니다.</p>
-<p><a class="detail-link" href="https://github.com/homesweetlove/RamFlow/blob/main/docs/REAL_APP_STUDY.ko.md">Chrome·VS Code 실측 보고서 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow/blob/main/docs/evidence/2026-11-10-real-apps/trials.csv">반복별 CSV ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow/blob/main/docs/evidence/2026-11-10-real-apps/summary.json">프로토콜·요약 JSON ↗</a></p>
-<p><a class="detail-link" href="https://github.com/homesweetlove/RamFlow/blob/main/docs/ENGINEERING_CASE_STUDY.ko.md">한국어 기술 사례 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow/blob/main/docs/ENGINEERING_CASE_STUDY.md">English case study ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow/blob/main/docs/VALIDATION.md">기능·복원 검증 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow">RamFlow 소스 ↗</a></p></section>
-<section class="detail-panel" data-rv id="luma"><p class="detail-meta">데스크톱 · 공개 소스 프리뷰 · MIT · 정식 설치 파일 없음</p>
-<h2>Luma — 자동화를 허용하되 실행 권한은 사람에게 남기는 브라우저</h2>
-<p>브라우저 자동화는 단순한 DOM 클릭을 넘어서야 합니다. 불특정 웹페이지와 AI 응답을 신뢰할 수 없는 데이터로 취급하고, 사용자의 현재 작업과 명시적인 승인을 중심으로 실행 구조를 설계했습니다.</p>
-<h3>문제 → 설계 선택 → 대가</h3>
-<div class="detail-grid">
-<div class="detail-mini"><h3>브라우저와 자원</h3><p>WinUI 3 네이티브 UI와 WebView2를 조합해 별도 Chromium을 번들하지 않습니다. 비활성 탭 일시 중지는 최선 노력이며 실제 8GB 성능 개선 수치는 아직 측정하지 않았습니다.</p></div>
-<div class="detail-mini"><h3>자동화의 신뢰 경계</h3><p>선택된 실제 전경 탭과 문서 식별자를 확인한 뒤에만 제한된 매크로를 실행합니다. 클릭 승인 후에도 대상 상태를 재검사하고, 전송된 효과는 무작정 재시도하지 않습니다.</p></div>
-<div class="detail-mini"><h3>개인정보와 전달 방식</h3><p>DPAPI 기반 타입 Vault와 엄격한 폼 필드 제한을 사용합니다. Claude·Gemini 작업 전달은 사용자가 검토한 뒤 직접 붙여 넣고 보내는 방식입니다.</p></div>
-<div class="detail-mini"><h3>AI 연동의 현재 범위</h3><p>내부 AgentBrowserFacade는 있지만 외부 MCP·Codex 제어 서버는 아직 없습니다. 이메일·예약·결제 등 자율 실행 기능을 제공한다고 주장하지 않습니다.</p></div>
-</div>
-<h3>개인정보와 실패 경로</h3>
-<p>공개 코드에서는 매크로를 저장·내보낼 때 민감한 입력값과 위험한 URL을 제한하고, 실행 전후 전경 탭·문서 식별자를 확인합니다. 기존 저장 파일까지 자동 정리하지는 않으며, 외부 사이트의 정책·화면 변경을 모두 통제할 수는 없습니다.</p>
-<h3>검증과 한계</h3>
-<p>매크로 동작, DOM Watch, Vault를 위한 회귀 테스트와 Windows 빌드 워크플로가 존재합니다. 하지만 모든 실제 사이트에서 동작한다는 의미는 아니며, 깨끗한 PC 설치·실사용 브라우징·CPU/RAM 성능 수치와 모델 공급자 사이트의 변경 대응은 추가 검증이 필요합니다.</p>
-<p class="detail-note">공개 소스 개발 프리뷰입니다. Vault나 실제 계정에 중요한 데이터를 넣기 전, Windows x64에서 직접 빌드하고 비민감 테스트 계정으로 검증하는 것이 권장됩니다.</p>
-<p><a class="detail-link" href="https://github.com/homesweetlove/Luma">공개 소스 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/Luma/blob/main/docs/SECURITY.md">보안 경계 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/Luma/blob/main/docs/ARCHITECTURE.md">아키텍처 ↗</a></p>
-</section>
-<section class="detail-panel" data-rv id="subject-japan"><p class="detail-meta">모바일 · MIT 공개 소스 · Android ARM64 테스트 APK</p><h2>Subject Japan — 여행자의 작은 불편을 연결하는 로컬 중심 앱</h2>
-<p>여행 중 번역·쇼핑 사이즈·결제·이동 정보는 서로 다른 앱에 흩어져 있습니다. Subject Japan은 주요 데이터를 기기 안에 두고, 외부 통신이 불가능할 때에도 핵심 문장과 여행 메모를 사용할 수 있도록 설계한 프로젝트입니다.</p>
-<h3>문제를 분석하고 선택한 구조</h3>
-<ul><li><strong>OS별 API 차이:</strong> React Native·Expo 공통 UI와 Swift/Kotlin 네이티브 모듈을 분리했습니다. OCR·음성 기능은 플랫폼별 권한이 필요하고 NFC 카드 판독은 실물 기기에서 추가 검증해야 합니다.</li><li><strong>오프라인 요구:</strong> 번역 제공자 계약을 분리하고 ML Kit 모델 설치 여부를 확인합니다. 전용 앱에서만 가능한 기능은 웹·Expo Go에서 불가능함을 표시합니다.</li><li><strong>데이터 무결성:</strong> 프로필·사이즈·번역 기록·일정은 로컬 저장을 우선하고 직렬 쓰기 및 데이터 검증을 사용합니다. 외부 데이터는 앱과 수집 파이프라인의 경계를 나눕니다.</li><li><strong>사용자 보호:</strong> 카메라·마이크·NFC·위치 기능은 필요할 때 호출하며, 앱이 확인하지 못한 잔액이나 번역 결과를 임의 생성하지 않습니다.</li></ul>
-<h3>코드로 확인된 범위와 남은 문제</h3>
-<p>Android·iOS 번역 및 여행용 네이티브 모듈, 도메인 단위 테스트, 웹 E2E, iOS 시뮬레이터 빌드 워크플로가 존재합니다. 다만 <strong>iPhone 실기기 검증 및 Apple NFC 권한 설정·서명은 별도</strong>이며 현재 완료된 것으로 표시하지 않습니다. 실물 FeliCa 카드에서 이용 기록이 20건보다 적을 때의 읽기 종료 조건도 추가 검증이 필요합니다.</p>
-<p class="detail-note">Project status: Public source and ARM64 test-signed Android APK. Android·iOS 자동 빌드 검증은 실기기 기능 검증을 대신하지 않습니다. iPhone 설치 패키지 및 스토어 정식 배포는 아직 없습니다.</p>
-<p><a class="detail-link" href="https://github.com/homesweetlove/Subject-Japan">공개 소스 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/Subject-Japan/releases">Android 테스트 APK ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/Subject-Japan/blob/main/docs/device-validation.md">실기기 검증 체크리스트 ↗</a></p>
-</section>
+<figure class="detail-figure"><img src="assets/ramflow/real-apps-comparison.png" width="1980" height="1350" loading="lazy" alt="Chrome 검색·정렬과 VS Code 코드 완성·저장에서 미사용/사용을 비교한 그래프. 네 기능 모두 5개 대응 블록에서 p95 지연이 감소했습니다." data-en-alt="Paired block-level p95 latency fell for all four Chrome and VS Code operations."><figcaption data-en="Each dot represents the p95 of 30 operations. Lines connect paired runs within a session.">각 점은 30회 작업의 p95, 선은 같은 앱 세션의 대응 쌍입니다.</figcaption></figure>
+<p class="detail-note" data-en="Background throughput fell about 60%. The checks covered correctness and restoration across 20 conditions and 1,200 operations. This experiment used background priority control with the actual engine and tray. The job queue and forced trimming were disabled.">전경 응답에 자원을 양보한 배경 부하의 처리량은 약 60% 감소했습니다. 20개 조건·1,200개 기능 작업의 결과 정확성과 변경한 자원 설정의 원복을 확인했습니다. 이 성능 비교는 배경 우선순위 제어와 실제 Core·트레이를 사용했으며, 작업 큐와 강제 Working Set 축소는 사용하지 않았습니다.</p>
+<h3 data-en="Reducing the UI memory footprint">도구 자체의 상주 비용도 줄이다</h3>
+<p data-en="Switching to the tray reduced UI private memory from 55.27 to 12.57 MiB while retaining the engine. A separate version comparison (0.3.3 to 0.3.4) measured median peak resident memory of 347.6 versus 165.0 MiB and private memory of 263.5 versus 80.6 MiB.">최신 UI→트레이 전환 측정에서는 UI 부분의 전용 메모리가 <strong>55.27→12.57MiB</strong>로 줄었고 동일 엔진이 유지됐습니다. 이전 0.3.3→0.3.4 자체 측정에서는 최대 상주 메모리 중앙값 347.6→165.0MiB, 전용 메모리 263.5→80.6MiB를 기록했습니다. 서로 다른 비교의 UI 프로세스 측정값은 별도로 보존했습니다.</p>
+<h3 data-en="Validation">검증 자료</h3>
+<p data-en="The project records 218 assertions covering Windows APIs, IPC and child processes, 26 storage checks, 38 independent observer checks and 70 legacy Python checks. The test sessions used generated files and isolated profiles.">Windows API·IPC·실제 큐 자식 실행 218개 assertion, 저장소 26개, 독립 관찰기 38개, 기존 Python 70개 검증을 통과했습니다. 개인 프로필·문서 없이 테스트용 앱 세션과 생성 파일만 사용했습니다.</p>
+<p><a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Windows/blob/main/docs/REAL_APP_STUDY.ko.md" data-en="Chrome and VS Code study (Korean) ↗">Chrome·VS Code 실측 보고서 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Windows/blob/main/docs/evidence/2026-11-10-real-apps/trials.csv" data-en="Trial CSV ↗">반복별 CSV ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Windows/blob/main/docs/evidence/2026-11-10-real-apps/summary.json" data-en="Protocol and summary ↗">프로토콜·요약 JSON ↗</a></p>
+<p><a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Windows/blob/main/docs/ENGINEERING_CASE_STUDY.ko.md" data-en="Korean case study ↗">한국어 기술 사례 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Windows/blob/main/docs/ENGINEERING_CASE_STUDY.md">English case study ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Windows/blob/main/docs/VALIDATION.md" data-en="Validation ↗">기능·복원 검증 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/RamFlow_Windows" data-en="Source ↗">RamFlow 소스 ↗</a></p></section>
 <section class="detail-panel" data-rv id="semg">
-<p class="detail-meta">학부 연구 · 진행 중 · 공개 데이터</p>
-<h2>sEMG 기반 팔꿈치 관절각 연속 추정</h2>
-<p>이두근·삼두근의 표면근전도(sEMG) 신호로 팔꿈치 관절각을 연속 회귀하는 연구를 진행하고 있습니다. 최종 목표는 로봇팔 제어에 연결할 수 있는 일반화 성능과 낮은 추론 지연을 확인하는 것입니다. 손목·손 제스처 분류는 이 연구의 범위에 포함하지 않습니다.</p>
-<h3>현재 연구 질문</h3>
-<ul>
-<li><strong>피험자 간 일반화:</strong> 사람마다 다른 근활성 패턴 때문에 다른 참여자에게 적용했을 때 오차가 얼마나 커지는가?</li>
-<li><strong>짧은 보정:</strong> 보정 데이터가 0·5·15·30초일 때 MAE·RMSE가 어떻게 달라지는가?</li>
-<li><strong>경량 추론:</strong> 2채널 입력만으로 각도 정확도와 실제 추론 지연의 균형을 어떻게 측정할 것인가?</li>
-</ul>
-<h3>평가 방향</h3>
-<p>공개된 팔꿈치 각도·sEMG 동시 측정 데이터를 사용하고, 피험자 독립 분할을 우선합니다. MAE/RMSE, 보정 시간별 오차 곡선, 모델 추론 지연을 구분해 평가할 계획입니다. 전이학습·개인별 보정을 주요 비교 대상으로 검토합니다.</p>
-<p class="detail-note">연구 진행 중: 확정되지 않은 정량 성능, 참가자 수, 로봇팔 실시간 구동 성과를 검증 완료로 표현하지 않습니다.</p>
+<p class="detail-meta">sEMG · Python · Knowledge distillation</p>
+<h2><span data-en="Elbow-angle estimation from surface EMG">sEMG 기반 팔꿈치 관절각 연속 추정</span></h2>
+<p data-en="I estimate continuous elbow angle from biceps and triceps signals. Each of five folds used 24 people for training and six for evaluation. Directly trained and distilled students had matching architectures.">이두근과 삼두근의 표면근전도로 팔꿈치 각도를 추정합니다. 공개 데이터 30명을 5개 그룹으로 나누고, 매번 24명으로 학습해 나머지 6명에게 평가했습니다. 같은 크기의 학생 모델을 직접 학습하거나 교사 모델의 예측으로 증류해 비교했습니다.</p>
+<p data-en="Of six families, the distilled GRU achieved the lowest MAE at 18.155° and a median model-only CPU time of 0.317 ms. Transformer improved most over direct training (0.362°). TCN error increased by 0.007°.">6종 중 증류한 GRU의 평균 절대 오차가 18.155°로 가장 낮았고, CPU에서 모델 추론 시간 중앙값은 0.317ms였습니다. 직접 학습 대비 개선 폭은 Transformer가 0.362°로 가장 컸습니다. TCN은 0.007° 악화됐습니다.</p>
+<p class="detail-note" data-en="Checkpoint selection and evaluation used the same development folds. Independent testing and comparisons of 0, 5, 15 and 30 seconds of calibration remain open. Timing excludes sensing and feature extraction.">체크포인트를 선택한 개발 분할에서 평가했습니다. 독립 피험자 검증과 0·5·15·30초 보정 비교는 추가 과제입니다. 측정 시간은 센서 수집과 특징 추출을 제외합니다.</p>
+<p><a class="detail-link" href="https://github.com/homesweetlove/semg_kd.lab" data-en="Research code ↗">연구 코드 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/semg_kd.lab/blob/main/README.en.md" data-en="Results ↗">모델별 비교 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/semg_kd.lab/actions/workflows/verify-results.yml" data-en="Recomputation checks ↗">검산 기록 ↗</a></p>
+</section>
+<section class="detail-panel" data-rv id="triage">
+<p class="detail-meta">Python · Sentry · pytest</p>
+<h2>Test Failure Triage Agent</h2>
+<p data-en="A CI log pointed to an absolute path missing from the local checkout. I traced the repeated tool calls and changed path resolution to look up the matching file inside the repository.">테스트 로그에 적힌 CI 서버의 경로를 로컬에서 그대로 사용하면 소스 파일을 찾지 못합니다. 에이전트가 같은 요청을 반복하는 과정을 기록하고, 저장소 안에서 실제 파일을 찾도록 경로 처리를 수정했습니다.</p>
+<p data-en="Across seven runs per scenario, median tool errors fell from four to zero. The agent checked the proposed fix by running tests on a copy of the sample repository.">두 조건을 각각 7회 실행했습니다. 도구 호출 오류의 중앙값은 4회에서 0회로 줄었고, 수정안은 예제 저장소의 복사본에서 테스트했습니다.</p>
+<p class="detail-note" data-en="These runs used a deterministic mock model with synthetic inputs. They do not measure real language model performance.">합성 입력과 결정론적 모의 모델을 사용했습니다. 실제 언어 모델의 성능은 측정하지 않았습니다.</p>
+<p><a class="detail-link" href="https://homesweetlove.github.io/test-failure-triage-agent/" data-en="Compare traces ↗">실행 기록 비교 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/test-failure-triage-agent" data-en="Code and protocol ↗">소스와 실험 조건 ↗</a></p>
+</section>
+<section class="detail-panel" data-rv id="luma"><p class="detail-meta" data-en="Desktop · MIT · Source preview">데스크톱 · 공개 소스 프리뷰 · MIT · 정식 설치 파일 없음</p>
+<h2 data-en="Luma — A browser with user-approved automation">Luma — 자동화를 허용하되 실행 권한은 사람에게 남기는 브라우저</h2>
+<p data-en="The browser treats web pages and model output as untrusted. Actions depend on the active document and explicit user approval.">브라우저 자동화는 단순한 DOM 클릭을 넘어서야 합니다. 불특정 웹페이지와 AI 응답을 신뢰할 수 없는 데이터로 취급하고, 사용자의 현재 작업과 명시적인 승인을 중심으로 실행 구조를 설계했습니다.</p>
+<h3 data-en="Design choices">문제 → 설계 선택 → 대가</h3>
+<div class="detail-grid">
+<div class="detail-mini"><h3 data-en="Browser runtime">브라우저와 자원</h3><p data-en="WinUI 3 and WebView2 share the system runtime. Suspending inactive tabs is best effort. The impact on an 8 GB PC is unmeasured.">WinUI 3 네이티브 UI와 WebView2를 조합해 별도 Chromium을 번들하지 않습니다. 비활성 탭 일시 중지는 최선 노력이며 실제 8GB 성능 개선 수치는 아직 측정하지 않았습니다.</p></div>
+<div class="detail-mini"><h3 data-en="Automation boundaries">자동화의 신뢰 경계</h3><p data-en="Macros check the foreground tab and document. Luma rechecks the target after approval and avoids blindly retrying actions with side effects.">선택된 실제 전경 탭과 문서 식별자를 확인한 뒤에만 제한된 매크로를 실행합니다. 클릭 승인 후에도 대상 상태를 재검사하고, 전송된 효과는 무작정 재시도하지 않습니다.</p></div>
+<div class="detail-mini"><h3 data-en="Private data">개인정보와 전달 방식</h3><p data-en="The vault uses DPAPI and field restrictions. Users review and send handoffs to Claude or Gemini manually.">DPAPI 기반 타입 Vault와 엄격한 폼 필드 제한을 사용합니다. Claude·Gemini 작업 전달은 사용자가 검토한 뒤 직접 붙여 넣고 보내는 방식입니다.</p></div>
+<div class="detail-mini"><h3 data-en="AI integration">AI 연동의 현재 범위</h3><p data-en="An internal AgentBrowserFacade exists. External MCP and Codex control servers and autonomous transactions are outside the preview.">내부 AgentBrowserFacade는 있지만 외부 MCP·Codex 제어 서버는 아직 없습니다. 이메일·예약·결제 등 자율 실행 기능을 제공한다고 주장하지 않습니다.</p></div>
+</div>
+<h3 data-en="Failure handling">개인정보와 실패 경로</h3>
+<p data-en="Saving and exporting macros restricts sensitive inputs and unsafe URLs. Tab and document identities are checked before and after execution. Earlier saved files and changes to external sites remain limitations.">공개 코드에서는 매크로를 저장·내보낼 때 민감한 입력값과 위험한 URL을 제한하고, 실행 전후 전경 탭·문서 식별자를 확인합니다. 기존 저장 파일까지 자동 정리하지는 않으며, 외부 사이트의 정책·화면 변경을 모두 통제할 수는 없습니다.</p>
+<h3 data-en="Test coverage">검증과 한계</h3>
+<p data-en="Regression tests cover macros, DOM Watch and the vault. Clean installs, CPU and RAM usage in everyday browsing, and provider changes need more testing.">매크로 동작, DOM Watch, Vault를 위한 회귀 테스트와 Windows 빌드 워크플로가 존재합니다. 하지만 모든 실제 사이트에서 동작한다는 의미는 아니며, 깨끗한 PC 설치·실사용 브라우징·CPU/RAM 성능 수치와 모델 공급자 사이트의 변경 대응은 추가 검증이 필요합니다.</p>
+<p class="detail-note" data-en="Source preview for Windows x64. Test with non-sensitive data before using real accounts. No stable installer is available.">공개 소스 개발 프리뷰입니다. Vault나 실제 계정에 중요한 데이터를 넣기 전, Windows x64에서 직접 빌드하고 비민감 테스트 계정으로 검증하는 것이 권장됩니다.</p>
+<p><a class="detail-link" href="https://github.com/homesweetlove/Luma" data-en="Source ↗">공개 소스 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/Luma/blob/main/docs/SECURITY.md" data-en="Security boundaries ↗">보안 경계 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/Luma/blob/main/docs/ARCHITECTURE.md" data-en="Architecture ↗">아키텍처 ↗</a></p>
+</section>
+<section class="detail-panel" data-rv id="subject-japan"><p class="detail-meta" data-en="Mobile · MIT · Android ARM64 test build">모바일 · MIT 공개 소스 · Android ARM64 테스트 APK</p><h2 data-en="Subject Japan — Travel tools that work offline">Subject Japan — 여행자의 작은 불편을 연결하는 로컬 중심 앱</h2>
+<p data-en="Travelers often switch between separate apps for phrases, sizes, payments and transit. Subject Japan keeps frequently used phrases and notes on the device.">여행 중 번역·쇼핑 사이즈·결제·이동 정보는 서로 다른 앱에 흩어져 있습니다. Subject Japan은 주요 데이터를 기기 안에 두고, 외부 통신이 불가능할 때에도 핵심 문장과 여행 메모를 사용할 수 있도록 설계한 프로젝트입니다.</p>
+<h3 data-en="Design choices">문제를 분석하고 선택한 구조</h3>
+<ul><li data-en="Platform APIs. React Native and Expo share UI code. Swift and Kotlin modules handle OCR, speech and NFC with platform-specific permissions."><strong>OS별 API 차이:</strong> React Native·Expo 공통 UI와 Swift/Kotlin 네이티브 모듈을 분리했습니다. OCR·음성 기능은 플랫폼별 권한이 필요하고 NFC 카드 판독은 실물 기기에서 추가 검증해야 합니다.</li><li data-en="Offline use. Local phrase packs work without a connection. Free-text translation needs downloaded ML Kit models and a native build."><strong>오프라인 요구:</strong> 번역 제공자 계약을 분리하고 ML Kit 모델 설치 여부를 확인합니다. 전용 앱에서만 가능한 기능은 웹·Expo Go에서 불가능함을 표시합니다.</li><li data-en="Data integrity. Profiles, sizes, history and plans are stored locally. Writes are serialized and external data passes through a separate collection pipeline."><strong>데이터 무결성:</strong> 프로필·사이즈·번역 기록·일정은 로컬 저장을 우선하고 직렬 쓰기 및 데이터 검증을 사용합니다. 외부 데이터는 앱과 수집 파이프라인의 경계를 나눕니다.</li><li data-en="Permissions. Camera, microphone, location and NFC access are requested when needed. Missing readings and translations stay unavailable."><strong>사용자 보호:</strong> 카메라·마이크·NFC·위치 기능은 필요할 때 호출하며, 앱이 확인하지 못한 잔액이나 번역 결과를 임의 생성하지 않습니다.</li></ul>
+<h3 data-en="Current test coverage">코드로 확인된 범위와 남은 문제</h3>
+<p data-en="Tests cover domain logic and browser workflows. Android and iOS simulator builds passed. A signed iPhone build, Apple NFC entitlement and scans of physical FeliCa cards with short histories still need verification.">Android·iOS 번역 및 여행용 네이티브 모듈, 도메인 단위 테스트, 웹 E2E, iOS 시뮬레이터 빌드 워크플로가 존재합니다. 다만 <strong>iPhone 실기기 검증 및 Apple NFC 권한 설정·서명은 별도</strong>이며 현재 완료된 것으로 표시하지 않습니다. 실물 FeliCa 카드에서 이용 기록이 20건보다 적을 때의 읽기 종료 조건도 추가 검증이 필요합니다.</p>
+<p class="detail-note" data-en="The developer used the app in Japan on November 21–23, 2026. The November 25 Android ARM64 APK is test-signed. A per-device feature matrix and signed iPhone distribution remain open.">개발자가 2026년 11월 21~23일 일본에서 사용했고, 11월 25일 Android ARM64 테스트 APK를 공개했습니다. 기능별 실기기 검증과 iPhone용 서명은 남아 있습니다.</p>
+<p><a class="detail-link" href="https://github.com/homesweetlove/Subject-Japan" data-en="Source ↗">공개 소스 ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/Subject-Japan/releases" data-en="Android test APK ↗">Android 테스트 APK ↗</a> · <a class="detail-link" href="https://github.com/homesweetlove/Subject-Japan/blob/main/docs/device-validation.md" data-en="Device checklist ↗">실기기 검증 체크리스트 ↗</a></p>
 </section>
 <section class="detail-panel" data-rv id="other-work">
-<p class="detail-meta">오픈소스 · 제품 프리뷰 · 데모</p>
-<h2>다른 공개 프로젝트</h2>
+<p class="detail-meta" data-en="Open source · Previews · Demos">오픈소스 · 제품 프리뷰 · 데모</p>
+<h2 data-en="Other projects">다른 공개 프로젝트</h2>
 <div class="detail-grid">
-<div class="detail-mini"><h3>YeaAnBus Open Source</h3><p>안동·예천 지역 버스 정보 Android 코드 공개본입니다. 실제 API 키가 필요하고 실기기 검증은 별도이며, README 일러스트는 실제 화면이 아닙니다.</p><a href="https://github.com/homesweetlove/YeaAnBus-OpenSource">GitHub ↗</a></div>
-<div class="detail-mini"><h3>MusicCut</h3><p>멀티트랙 편집과 DSP, 선택적 온디바이스 AI 음원 분리를 다루는 Android 개발 프리뷰입니다. 정식 서명 APK는 없습니다.</p><a href="https://github.com/homesweetlove/MusicCut">GitHub ↗</a></div>
-<div class="detail-mini"><h3>IDEONQ Clinic</h3><p>가상의 예약·접수·진료 흐름으로 구성된 정적 UI 데모입니다. 운영 서버·실제 환자 데이터·인증 기능은 공개본에 포함하지 않습니다.</p><a href="https://ideonq-clinic.vercel.app/">인터랙티브 데모 ↗</a> · <a href="https://github.com/homesweetlove/ideonq-clinic">GitHub ↗</a></div>
-<div class="detail-mini"><h3>Paper Assistant</h3><p>한국어 논문·보고서의 표현과 형식적 검토 지점을 로컬에서 알려주는 도구입니다. 연구의 품질이나 사실관계를 자동 판정하지 않습니다.</p><a href="https://github.com/homesweetlove/paper-assistant">GitHub ↗</a></div>
+<div class="detail-mini"><h3>YeaAnBus Open Source</h3><p data-en="Android transit information for Andong and Yecheon. A personal API key and separate device validation are required. The README contains illustrations.">안동·예천 지역 버스 정보 Android 코드 공개본입니다. 실제 API 키가 필요하고 실기기 검증은 별도이며, README 일러스트는 실제 화면이 아닙니다.</p><a href="https://github.com/homesweetlove/YeaAnBus-OpenSource">GitHub ↗</a></div>
+<div class="detail-mini"><h3>MusicCut</h3><p data-en="Android multitrack audio editing, DSP and optional on-device stem separation. A signed production APK is unavailable.">멀티트랙 편집과 DSP, 선택적 온디바이스 AI 음원 분리를 다루는 Android 개발 프리뷰입니다. 정식 서명 APK는 없습니다.</p><a href="https://github.com/homesweetlove/MusicCut">GitHub ↗</a></div>
+<div class="detail-mini"><h3>IDEONQ Clinic</h3><p data-en="A clinic workflow demo with fictional appointments and records. It excludes production servers, patient records and authentication.">가상의 예약·접수·진료 흐름으로 구성된 정적 UI 데모입니다. 운영 서버·실제 환자 데이터·인증 기능은 공개본에 포함하지 않습니다.</p><a href="https://ideonq-clinic.vercel.app/" data-en="Interactive demo ↗">인터랙티브 데모 ↗</a> · <a href="https://github.com/homesweetlove/ideonq-clinic">GitHub ↗</a></div>
+<div class="detail-mini"><h3>Paper Assistant</h3><p data-en="A local checker for Korean academic writing and formatting. It leaves fact-checking and research assessment to the author.">한국어 논문·보고서의 표현과 형식적 검토 지점을 로컬에서 알려주는 도구입니다. 연구의 품질이나 사실관계를 자동 판정하지 않습니다.</p><a href="https://github.com/homesweetlove/paper-assistant">GitHub ↗</a></div>
 </div>
 </section>
 
-<p class="more" data-rv><a href="labs.html">실험실과 도구</a><a href="resume.html">이력서</a></p>
+<p class="more" data-rv><a href="labs.html" data-en="Labs and tools">실험실과 도구</a><a href="resume.html" data-en="Resume">이력서</a></p>
 </div>
 </main>
 

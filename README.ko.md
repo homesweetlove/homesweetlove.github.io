@@ -11,14 +11,17 @@
 | 페이지 | 내용 |
 | --- | --- |
 | [홈](index.html) | 대표 작업, RamFlow 측정 시각화, 추가 공개 프로젝트, 연락처 |
-| [기술 사례](work.html) | RamFlow, Luma, Subject Japan, sEMG 팔꿈치 각도 연구 |
+| [기술 사례](work.html) | TorchClinic, RamFlow Linux / Windows, Test Failure Triage Agent, Luma, Subject Japan, sEMG 팔꿈치 각도 연구 |
 | [실험실과 도구](labs.html) | Android 앱, 웹 데모, 생산성 도구, 수업 코드, 한·영 IT 뉴스 |
 | [이력서](resume.html) · [CV](cv.html) | 간단 이력과 확장 기술 경험 |
 | [브라우저 도구](tools.html) | 로컬 우선 문서·텍스트 유틸리티 |
 
 ## 프로젝트 공개 상태
 
-- **RamFlow:** MIT 공개 소스. 단일 PC·합성 부하의 Chrome/VS Code 실험에서 기능별 p95 중앙 지연이 45~49% 감소했으며, 배경 처리량 감소도 함께 공개합니다.
+- **[TorchClinic](work.html#torchclinic)** · PyTorch 모델 진단, 단일 GB10 실험 및 원자료
+- **[RamFlow Linux](work.html#ramflow-linux)** · 8개 VM 구성에서 수행한 160개 대응 블록 실험
+- **[Test Failure Triage Agent](work.html#triage)** · 모의 모델을 사용한 오류 추적 및 수정 전후 비교
+- **RamFlow Windows:** MIT 공개 소스. 단일 PC·합성 부하의 Chrome/VS Code 실험에서 기능별 p95 중앙 지연이 45~49% 감소했으며, 배경 처리량 감소도 함께 공개합니다.
 - **Subject Japan:** MIT 공개 소스 및 ARM64 Android 개발용 서명 테스트 APK. 실기기 NFC·카메라·마이크 검증을 완료했다고 주장하지 않습니다.
 - **Luma:** WinUI 3/WebView2 기반 MIT 공개 소스 프리뷰. 안정적인 Windows 설치 파일은 아직 없습니다.
 - **YeaAnBus Open Source:** 개인 API 키를 제외한 Android 포트폴리오 공개본. 실기기·승인 API 검증은 별도입니다.
@@ -44,4 +47,4 @@
 - `tools.html`, `pdf-tools.html`, `readme-generator.html` — 웹 유틸리티
 - `PROFILE_README.md` — 별도 [GitHub 프로필 README](https://github.com/homesweetlove/homesweetlove) 복사본
 
-최종 콘텐츠 점검: **2026년 11월 16일**.
+최종 콘텐츠 점검: **2026년 12월 26일**.

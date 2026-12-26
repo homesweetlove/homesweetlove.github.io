@@ -11,7 +11,7 @@ A lightweight, bilingual portfolio of verified engineering work, open-source pro
 | Page | Contents |
 | --- | --- |
 | [Home](index.html) | Featured work, RamFlow measurement visualization, selected public projects and contact |
-| [Engineering case studies](work.html) | RamFlow, Luma, Subject Japan, sEMG elbow-angle research and additional public projects |
+| [Engineering case studies](work.html) | TorchClinic, RamFlow Linux / Windows, Test Failure Triage Agent, Luma, Subject Japan, sEMG elbow-angle research and additional public projects |
 | [Labs & tools](labs.html) | Android apps, web demos, writing tools, coursework and bilingual IT news |
 | [Resume](resume.html) · [CV](cv.html) | Concise and extended engineering background |
 | [Browser tools](tools.html) | Local-first document and text utilities |
@@ -19,7 +19,10 @@ A lightweight, bilingual portfolio of verified engineering work, open-source pro
 
 ## Accurate project status
 
-- **RamFlow:** MIT-licensed Windows source with a reproducible, single-PC Chrome/VS Code study. Its 45–49% lower median p95 foreground latency was measured under specified synthetic contention, accompanied by a background-throughput cost.
+- **[TorchClinic](work.html#torchclinic)** · PyTorch profiling, single-GB10 evidence and raw measurements
+- **[RamFlow Linux](work.html#ramflow-linux)** · 160 paired blocks across eight VM configurations
+- **[Test Failure Triage Agent](work.html#triage)** · Reproducible mock runs and trace comparison
+- **RamFlow Windows:** MIT-licensed Windows source with a reproducible, single-PC Chrome/VS Code study. Its 45–49% lower median p95 foreground latency was measured under specified synthetic contention, accompanied by a background-throughput cost.
 - **Subject Japan:** MIT-licensed source and ARM64 Android **test-signed** APK. Real-device NFC, camera, microphone and translation checks are not claimed as complete.
 - **Luma:** MIT-licensed WinUI 3/WebView2 browser **source preview**; no stable installer.
 - **YeaAnBus Open Source:** Public Android portfolio source, without private API credentials; real-device and API setup remain separate.
@@ -45,6 +48,6 @@ The productivity utilities run in the browser; read their individual pages befor
 - `tools.html`, `pdf-tools.html`, `readme-generator.html` — standalone browser tools
 - `PROFILE_README.md` — snapshot of the separate [GitHub profile README](https://github.com/homesweetlove/homesweetlove)
 
-Last portfolio-content review: **November 16, 2026**.
+Last portfolio-content review: **December 26, 2026**.
 
 Study Notes stores data in localStorage on the current browser, not in GitHub. Export JSON regularly; there is no automatic cross-device sync. DOCX export preserves basic document text and headings, not embedded images or rich formatting.

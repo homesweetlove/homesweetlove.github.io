@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>i_so_free · Systems & Product Engineering</title>
-<meta name="description" content="제약된 환경에서 신뢰할 수 있는 소프트웨어를 설계합니다. RamFlow, Luma, Subject Japan, sEMG 연구 사례." data-en-content="Engineering reliable, resource-aware systems. Selected work in desktop, automation, mobile and sEMG research.">
+<meta name="description" content="제약된 환경에서 신뢰할 수 있는 소프트웨어를 설계합니다. TorchClinic, RamFlow, Subject Japan, sEMG 연구 사례." data-en-content="Engineering reliable, resource-aware systems. TorchClinic, RamFlow, mobile applications and sEMG research.">
 <link rel="canonical" href="https://homesweetlove.github.io/">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=14">
-<link rel="stylesheet" href="assets/home.css?v=8">
+<link rel="stylesheet" href="assets/home.css?v=9">
 <script src="assets/i18n.js?v=1"></script>
 <script>try{if(localStorage.getItem('skin')==='mac')document.documentElement.dataset.skin='mac';var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')</script>
 </head>
@@ -69,7 +69,7 @@
         <span class="ln"><span class="ln-in" data-en="designed for">안정적으로 동작하는</span></span>
         <span class="ln"><span class="ln-in" data-en="constrained environments.">소프트웨어를 설계합니다.</span></span>
       </h1>
-      <p class="top-desc" data-en="Beyond features, I document the trade-offs, the validation and the limitations that remain.">기능뿐 아니라 설계 판단과 검증, 남은 한계를 기록합니다.</p>
+      <p class="top-desc" data-en="I study CPU scheduling, diagnose bottlenecks in PyTorch and build mobile tools for everyday use.">CPU 스케줄링과 PyTorch 병목을 연구하고 일상에서 쓰는 모바일 앱을 만듭니다.</p>
       <div class="top-actions">
         <a href="#projects" class="btn btn-primary" data-en="See selected work">대표 프로젝트 보기</a>
         <a href="resume.html" class="tlink"><span data-en="Resume">이력서</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
@@ -115,18 +115,24 @@
   <!-- 대표 프로젝트 -->
   <section id="projects" class="blk blk-alt">
     <div class="wrap">
-      <h2 class="blk-title" data-words data-en="Focused work, not a repository count">프로젝트 수보다 문제 해결의 깊이</h2>
-      <p class="blk-intro" data-rv data-en="Four selected directions, with public code and honest preview or research status.">시스템 설계를 중심으로 제품과 연구까지 확장한 대표 작업입니다. 공개 코드와 검증 범위를 구분해 안내합니다.</p>
+      <h2 class="blk-title" data-words data-en="Selected projects">대표 프로젝트</h2>
+      <p class="blk-intro" data-rv data-en="Explore the measurements, source code and limitations behind each project.">프로젝트별 측정 결과와 실험 조건, 소스 코드를 함께 정리했습니다.</p>
+
+      <div class="study-list" data-rv>
+        <a href="work.html#torchclinic"><strong>TorchClinic</strong><span data-en="Finding PyTorch bottlenecks across eight architectures">모델 8종에서 PyTorch 병목을 찾는 방법</span><small>Python · PyTorch</small></a>
+        <a href="work.html#ramflow-linux"><strong>RamFlow Linux</strong><span data-en="Choosing a scheduling policy across eight VM configurations">가상 머신 8개 구성에서 비교한 CPU 스케줄링 정책</span><small>Rust · Linux</small></a>
+        <a href="work.html#triage"><strong>Test Failure Triage</strong><span data-en="Tracing repeated tool failures in a simulated agent run">모의 에이전트의 반복 호출 오류 추적과 수정 검증</span><small>Python · Sentry</small></a>
+      </div>
 
       <article class="lead" data-rv data-glow>
         <div class="lead-copy">
           <p class="kind"><span data-en="Systems">시스템</span><span class="open" data-en="Public source">소스 공개</span></p>
-          <h3>RamFlow</h3>
+          <h3>RamFlow Windows</h3>
           <p class="lead-desc" data-en="Protecting foreground work by letting selected background jobs yield resources. Under synthetic CPU and memory contention, Chrome and VS Code were compared in five paired sessions per app.">지정한 배경 작업이 자원을 양보해 현재 사용하는 앱의 응답을 보호합니다. 합성 CPU·메모리 경쟁 부하에서 Chrome과 VS Code를 앱별 5회 교차 비교했습니다.</p>
           <ul class="stack"><li>C# / .NET</li><li>Windows</li><li data-en="Validation">검증</li></ul>
           <p class="links">
             <a href="work.html#ramflow"><span data-en="Read the case study">사례 자세히 보기</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a href="https://github.com/homesweetlove/RamFlow" target="_blank" rel="noopener"><span data-en="Source code">소스 코드</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <a href="https://github.com/homesweetlove/RamFlow_Windows" target="_blank" rel="noopener"><span data-en="Source code">소스 코드</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
           </p>
         </div>
         <figure class="meter" id="meter">
@@ -203,9 +209,9 @@
           </svg>
           <p class="kind"><span data-en="Research">연구</span><span class="wip" data-en="In progress">진행 중</span></p>
           <h3 data-en="sEMG Elbow-Angle Estimation">sEMG 팔꿈치 각도 추정</h3>
-          <p class="card-desc" data-en="Undergraduate research on continuous elbow-angle regression from biceps/triceps sEMG, focusing on cross-subject error and short calibration.">이두근·삼두근 sEMG로 팔꿈치 각도를 연속 추정하는 학부 연구. 피험자 간 일반화 오차와 짧은 보정 전략을 검토합니다.</p>
+          <p class="card-desc" data-en="Compared six model families across 30 participants in development cross-validation. Independent testing is pending.">30명 대상 개발 교차검증에서 모델 6종의 각도 오차와 추론 시간을 비교했습니다. 독립 시험은 아직 진행하지 않았습니다.</p>
           <ul class="stack"><li>sEMG</li><li data-en="Signal processing">신호 처리</li><li data-en="Research">연구</li></ul>
-          <p class="links"><a href="work.html#semg"><span data-en="Research questions">연구 질문</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+          <p class="links"><a href="work.html#semg"><span data-en="Development results">개발 검증 결과</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
         </article>
       </div>
 
@@ -231,9 +237,9 @@
       <h2 class="blk-title" data-words data-en="Depth in systems, breadth across products">시스템의 깊이, 제품 경험의 폭</h2>
       <p class="blk-intro" data-rv data-en="Where I go deep, and where I have range.">깊이 파는 영역과 넓게 다뤄 본 영역을 나눠 적었습니다.</p>
       <dl class="range">
-        <div class="range-row" data-rv><dt><b data-en="Core">중심</b><span data-en="Systems">시스템</span></dt><dd><span>C# / .NET</span><span>Windows APIs</span><span>Process & Memory</span><span>Testing</span></dd></div>
+        <div class="range-row" data-rv><dt><b data-en="Core">중심</b><span data-en="Systems">시스템</span></dt><dd><span>Rust</span><span>C# / .NET</span><span>Windows APIs</span><span>Process & Memory</span><span>Testing</span></dd></div>
         <div class="range-row" data-rv><dt><b data-en="Product">제품</b><span data-en="Web & mobile">웹과 모바일</span></dt><dd><span>TypeScript</span><span>React</span><span>Kotlin</span><span>WinUI 3</span></dd></div>
-        <div class="range-row" data-rv><dt><b data-en="Exploration">탐구</b><span data-en="Research">연구</span></dt><dd><span>Python</span><span>Linux</span><span>Automation</span><span>sEMG</span></dd></div>
+        <div class="range-row" data-rv><dt><b data-en="Exploration">탐구</b><span data-en="Research">연구</span></dt><dd><span>Python</span><span>PyTorch</span><span>Linux</span><span>Automation</span><span>sEMG</span></dd></div>
       </dl>
     </div>
   </section>
@@ -262,6 +268,7 @@
       <div class="reach-actions" data-rv>
         <button class="btn btn-primary" type="button" id="copy-mail" data-mail="xxibgoasis@gmail.com" data-done="복사했습니다" data-en-data-done="Copied"><span data-en="Copy address">주소 복사</span></button>
         <a class="btn btn-ghost" href="mailto:xxibgoasis@gmail.com" data-en="Write an email">메일 쓰기</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/homesweetlove/">LinkedIn</a>
         <a class="btn btn-ghost" href="https://github.com/homesweetlove" target="_blank" rel="noopener">GitHub</a>
       </div>
       <p class="sr-note" id="copy-note" role="status" aria-live="polite"></p>
