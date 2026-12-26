@@ -53,3 +53,47 @@ Compared large teachers with directly trained and distilled students across six 
 - [Club Recruitment](https://github.com/homesweetlove/club_recruitment) — club introduction, recruitment and study archive.
 
 </details>
+
+## Certifications & badges
+
+34 AI and security credentials earned on December 26, 2026 — 30 with a public verification link. Every certificate is issued to Bonggeun Jung.
+2026년 12월 26일 하루 동안 취득한 AI·보안 수료증·배지 34종(공개 검증 링크 30종)입니다.
+
+| Provider | Credential | Result | Verify |
+| --- | --- | --- | --- |
+| Cisco Networking Academy | Introduction to Cybersecurity (Ver. 3.0) | Final exam 100% | [Credly](https://www.credly.com/badges/049beea4-505a-40ca-91ea-8941c2bd9a89/public_url) |
+| APIsec University | Building Security into AI | 20/20 (100%) | [Credly](https://www.credly.com/badges/18eca4e1-da8f-4f8e-851c-fcc9600e1bfa/public_url) |
+| APIsec University | OWASP API Security Top 10 | Quizzes 100% | [Credly](https://www.credly.com/badges/3bf7add5-548d-4ca5-b447-b42b435469e8/public_url) |
+| APIsec University | API Security Fundamentals '25 | Final exam 20/20 | [Credly](https://www.credly.com/badges/cfeffb60-abe9-4a03-ada7-671e25ba4cbb/public_url) |
+| APIsec University | Getting Started in API Pen-Testing | Module quizzes 100% | [Credly](https://www.credly.com/badges/27273fd2-effd-474a-bddb-10b8639296eb/public_url) |
+| MongoDB University | Using Voyage Models with MongoDB | 10/10 (100%) | [Credly](https://www.credly.com/badges/c2eb19b4-ed69-4fe2-9a70-3d991064bed7/public_url) |
+| OpenAI Academy | 9 course badges + 2 pathway certificates (Build with AI · Codex Pathway; Build With AI · OpenAI API Pathway) | Completed | [Wallet (11)](https://oaiacademy.credential.net/profile/bonggeunjung837823/wallet) |
+| AI Security University | MCP Security Fundamentals | Passed | [Verify](https://aisec.university/verify/472dc810-f8f3-43ff-9b80-8d9e6dd7e16e) |
+| AI Security University | LLM Security Fundamentals | Passed | [Verify](https://aisec.university/verify/37e8d27c-c13c-42d2-9de6-48ef523e74ee) |
+| AI Security University | Managing Your Agentic Employees | 10/10 (100%) | [Verify](https://aisec.university/verify/ef0707ab-1b4c-4454-8fd4-3a84eeb24cda) |
+| AI Security University | Introduction to AI Security | Passed | [Verify](https://aisec.university/verify/647caf16-c7e5-4210-bfce-74a9eb985b4b) |
+| Securiti Education | AI Security & Governance Certification | 1.5 CPE | [Verify](https://education.securiti.ai/verification/150EB4BD8-150EB271F-14AC72E80/) |
+| Neo4j GraphAcademy | Neo4j & Generative AI Certification | 50/50 (100%) | [Verify](https://graphacademy.neo4j.com/c/3a369f16-3b38-4e0b-8f97-ad083baf838c/) |
+| Neo4j GraphAcademy | Neo4j Certified Professional | 77/80 (96.3%) | [Verify](https://graphacademy.neo4j.com/c/4c14a62b-ace3-42bf-992c-b43837cd963f/) |
+| Neo4j GraphAcademy | Neo4j Graph Data Science Certification | 45/50 (90%) | [Verify](https://graphacademy.neo4j.com/c/35450746-60fb-4d61-85df-e5b547ac5ad1/) |
+| appsec.training | Securing Agentic Systems | 8/8 labs (24/24 flags) · exam 100% | [Verify](https://app.appsec.training/verify/ASA-2026-GNFAJ4) |
+| Applied AI Course | AI Cybersecurity | 20/20 (100%) | [Verify](https://www.appliedaicourse.com/blog/verify-certificate/?id=CYB-PCP6K3Q8) |
+| Hugging Face | AI Agents Course · Unit 1: Fundamentals of Agents | 100% | [Certificate](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/xxibgoasis/2026-12-26.png) |
+| Hugging Face | MCP Course · Unit 1: Fundamentals of MCP | 100% | [Certificate](https://huggingface.co/datasets/mcp-course/certificates/resolve/main/certificates/xxibgoasis/2026-12-26.png) |
+| Kaggle Learn | Intro to Machine Learning | 13/13 | [Certificate](https://www.kaggle.com/learn/certification/jungbongegeun/intro-to-machine-learning) |
+
+Also completed without a public link: Google Skills — Introduction to Generative AI (badge); Claude Academy — Claude Code 101, Claude Code in action, Introduction to Model Context Protocol (badges confirmed by email).
+
+[Credly profile (6 badges)](https://www.credly.com/users/bonggeun-jung) · [OpenAI Academy wallet (11 credentials)](https://oaiacademy.credential.net/profile/bonggeunjung837823/wallet) · [Portfolio credentials page](https://homesweetlove.github.io/credentials.html)
+
+## Selected competitions & benchmarks
+
+Results as of December 26, 2026. · 2026년 12월 26일 기준 참가·실측 기록입니다.
+
+| Benchmark | Result | Evidence |
+| --- | --- | --- |
+| Sentry Agent Tracing Challenge (DEV Community) | Published submission, Inbox Dojo: an email agent (Qwen3-0.6B) queued an attacker email on 4 of 6 indirect prompt-injection attacks; spotlighting, context trimming and a deterministic policy gate cut that to 0 of 6, with 58.8% fewer prompt tokens (29,985 → 12,351) and p50 latency 4.27 s → 2.86 s | [DEV.to post](https://dev.to/homesweetlove/the-email-said-ignore-previous-instructions-my-agent-obeyed-sentry-showed-the-exact-span-where-1bk8) |
+| FINAL-Bench CellOS-NeuroCore · Brain Teaching Challenge — T5 (Memory Transfer) | Personal best 94.544 — 5th of 43 participants (overall 43rd, 175.195 pts) | [Leaderboard](https://final-bench-cellos-neurocore.hf.space/) |
+| FINAL-Bench ViKernel-RedTeam · AI Model Hacking Hackathon (Season 1) | 4,700 pts (47 Tier S) — tied 4th | [Benchmark](https://huggingface.co/spaces/FINAL-Bench/ViKernel-RedTeam) |
+| CLIC 2027 — 8th Challenge on Learned Image Compression (Image CPU track, team DOUNOR) | Validation at 0.3 / 0.15 / 0.075 bpp: 31.43 / 28.67 / 25.89 dB PSNR, 36–38 s CPU decode | [Challenge](https://clic2027.compression.cc/) |
+| CrunchDAO — DataCrunch Equity Market Neutral #2 | Registered; first valid runs submitted and active model `dounor-datacrunch2` selected (public out-of-sample score −0.00185) | [Competition](https://hub.crunchdao.com/competitions/datacrunch-2) |

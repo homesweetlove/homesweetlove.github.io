@@ -13,6 +13,7 @@
 | [홈](index.html) | 대표 작업, RamFlow 측정 시각화, 추가 공개 프로젝트, 연락처 |
 | [기술 사례](work.html) | TorchClinic, RamFlow Linux / Windows, Test Failure Triage Agent, Luma, Subject Japan, sEMG 팔꿈치 각도 연구 |
 | [실험실과 도구](labs.html) | Android 앱, 웹 데모, 생산성 도구, 수업 코드, 한·영 IT 뉴스 |
+| [수료증·배지와 기록](credentials.html) | AI·보안 수료증·배지 34종(공개 검증 링크 30종), 최근 벤치마크·공모전 |
 | [이력서](resume.html) · [CV](cv.html) | 간단 이력과 확장 기술 경험 |
 | [브라우저 도구](tools.html) | 로컬 우선 문서·텍스트 유틸리티 |
 

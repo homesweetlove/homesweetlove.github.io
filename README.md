@@ -13,6 +13,7 @@ A lightweight, bilingual portfolio of verified engineering work, open-source pro
 | [Home](index.html) | Featured work, RamFlow measurement visualization, selected public projects and contact |
 | [Engineering case studies](work.html) | TorchClinic, RamFlow Linux / Windows, Test Failure Triage Agent, Luma, Subject Japan, sEMG elbow-angle research and additional public projects |
 | [Labs & tools](labs.html) | Android apps, web demos, writing tools, coursework and bilingual IT news |
+| [Credentials](credentials.html) | 34 certifications and badges (30 public verification links) and recent competitions & benchmarks |
 | [Resume](resume.html) · [CV](cv.html) | Concise and extended engineering background |
 | [Browser tools](tools.html) | Local-first document and text utilities |
 | [Study Notes](notes/) | Keyboard-first course notes, local browser storage, preview, PDF print, DOCX, Markdown and JSON backup |
