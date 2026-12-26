@@ -466,17 +466,17 @@
 @media(prefers-reduced-motion:reduce){.public-mini{transition:none}.public-mini:hover{transform:none}}
 
 /* Study links share the typography and color tokens used by the portfolio. */
-.study-list { margin:clamp(30px,4vw,52px) 0; border-top:1px solid color-mix(in srgb,var(--text) 20%,transparent); }
-.study-list a { display:grid; grid-template-columns:1.15fr 2.25fr 1fr auto; align-items:baseline; gap:16px; padding:23px 4px; color:var(--text); border-bottom:1px solid color-mix(in srgb,var(--text) 20%,transparent); }
-.study-list a::after { content:"↗"; font-size:1.1rem; }
-.study-list strong { font-size:clamp(1.08rem,1.7vw,1.26rem); letter-spacing:-.025em; }
-.study-list span, .study-list small { color:var(--text-dim); line-height:1.5; }
-.study-list small { font-size:.88rem; text-align:right; }
-.study-list a:is(:hover,:focus-visible) strong { text-decoration:underline; text-underline-offset:4px; }
+.study-list, .bench-list { margin:clamp(30px,4vw,52px) 0; border-top:1px solid color-mix(in srgb,var(--text) 20%,transparent); }
+.study-list a, .bench-list a { display:grid; grid-template-columns:1.15fr 2.25fr 1fr auto; align-items:baseline; gap:16px; padding:23px 4px; color:var(--text); border-bottom:1px solid color-mix(in srgb,var(--text) 20%,transparent); }
+.study-list a::after, .bench-list a::after { content:"↗"; font-size:1.1rem; }
+.study-list strong, .bench-list strong { font-size:clamp(1.08rem,1.7vw,1.26rem); letter-spacing:-.025em; }
+.study-list span, .study-list small, .bench-list span, .bench-list small { color:var(--text-dim); line-height:1.5; }
+.study-list small, .bench-list small { font-size:.88rem; text-align:right; }
+.study-list a:is(:hover,:focus-visible) strong, .bench-list a:is(:hover,:focus-visible) strong { text-decoration:underline; text-underline-offset:4px; }
 @media(max-width:780px) {
-  .study-list a { grid-template-columns:minmax(0,1fr) auto; gap:4px 10px; padding:18px 0; }
-  .study-list a::after { grid-area:1/2; }
-  .study-list span, .study-list small { grid-column:1/-1; text-align:left; }
+  .study-list a, .bench-list a { grid-template-columns:minmax(0,1fr) auto; gap:4px 10px; padding:18px 0; }
+  .study-list a::after, .bench-list a::after { grid-area:1/2; }
+  .study-list span, .study-list small, .bench-list span, .bench-list small { grid-column:1/-1; text-align:left; }
 }
 
 /* Archived measurements and original app captures */
