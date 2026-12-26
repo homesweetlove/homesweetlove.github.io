@@ -6,7 +6,19 @@ Computer science undergraduate and student researcher at Daegu Catholic Universi
 
 [Portfolio](https://homesweetlove.github.io/) · [Case studies](https://homesweetlove.github.io/work.html) · [Resume](https://homesweetlove.github.io/resume.html) · [CV](https://homesweetlove.github.io/cv.html) · [LinkedIn](https://www.linkedin.com/in/homesweetlove/)
 
-## Systems and machine learning
+## Selected work
+
+| Project | What I tested | Explore |
+| --- | --- | --- |
+| [TorchClinic](https://github.com/homesweetlove/torchclinic) | Which PyTorch layers slow a model down? | [ResNet-18 CPU report](https://homesweetlove.github.io/torchclinic.html) |
+| [RamFlow Linux](https://github.com/homesweetlove/RamFlow_Linux) | How do CPU groups affect Chrome latency? | [Compare 8 VM configurations](https://homesweetlove.github.io/work.html#ramflow-linux) |
+| [RamFlow Windows](https://github.com/homesweetlove/RamFlow_Windows) | What do background jobs give up for a faster foreground app? | [English and Korean reports](https://github.com/homesweetlove/RamFlow_Windows/tree/main/paper) |
+| [Surface EMG](https://github.com/homesweetlove/semg_kd.lab) | Can smaller models estimate elbow angle more accurately with a teacher? | [Compare 6 models](https://homesweetlove.github.io/work.html#semg) |
+| [Test Failure Triage](https://github.com/homesweetlove/test-failure-triage-agent) | Why did a simulated agent keep calling the same failing tool? | [Compare traces](https://homesweetlove.github.io/test-failure-triage-agent/) |
+| [Subject Japan](https://github.com/homesweetlove/Subject-Japan) | How can travelers ask for sizes offline? | [App screenshots](https://homesweetlove.github.io/work.html#subject-japan) |
+
+<details>
+<summary>Measurements, limitations and source data</summary>
 
 ### [TorchClinic](https://github.com/homesweetlove/torchclinic) · Python, PyTorch
 
@@ -27,17 +39,12 @@ Compared large teachers with directly trained and distilled students across six 
 
 [English overview](https://github.com/homesweetlove/semg_kd.lab/blob/main/README.en.md) · [Results](https://github.com/homesweetlove/semg_kd.lab/tree/main/results/six-family) · [Recompute the tables](https://github.com/homesweetlove/semg_kd.lab/blob/main/docs/REPRODUCIBILITY.md)
 
-## Tools and applications
-
-| Project | What to explore |
-| --- | --- |
-| [Test Failure Triage Agent](https://github.com/homesweetlove/test-failure-triage-agent) | [Compare traces](https://homesweetlove.github.io/test-failure-triage-agent/) for a CI path error and its fix. The demo uses synthetic inputs, a deterministic mock model and Sentry spans. |
-| [Subject Japan](https://github.com/homesweetlove/Subject-Japan) | Offline shopping phrases, saved sizes and native translation in React Native. [Android test build](https://github.com/homesweetlove/Subject-Japan/releases/tag/android-test-45522816079) · [Device checklist](https://github.com/homesweetlove/Subject-Japan/blob/main/docs/device-validation.md) |
-| [MusicCut](https://github.com/homesweetlove/MusicCut) | Android multitrack editing, DSP and optional on-device stem separation. [Build checks](https://github.com/homesweetlove/MusicCut/actions/workflows/android.yml) |
+</details>
 
 <details>
 <summary>More public projects</summary>
 
+- [MusicCut](https://github.com/homesweetlove/MusicCut) — Android multitrack editing, DSP and optional on-device stem separation.
 - [Luma](https://github.com/homesweetlove/Luma) — WinUI 3 and WebView2 browser preview with user-approved automation.
 - [YeaAnBus](https://github.com/homesweetlove/YeaAnBus-OpenSource) — Android transit information for Andong and Yecheon.
 - [IDEONQ Clinic](https://github.com/homesweetlove/ideonq-clinic) — [interactive demo](https://ideonq-clinic.vercel.app) with synthetic records.

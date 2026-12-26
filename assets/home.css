@@ -478,3 +478,25 @@
   .study-list a::after { grid-area:1/2; }
   .study-list span, .study-list small { grid-column:1/-1; text-align:left; }
 }
+
+/* Archived measurements and original app captures */
+.experiment,.travel-screens{margin:28px 0 0;border-top:1px solid color-mix(in srgb,var(--text) 15%,transparent);padding-top:22px}
+.experiment label,.travel-screens figcaption{font-size:1rem;font-weight:600}
+.experiment label{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.experiment select{max-width:100%;min-height:44px;border:1px solid var(--text-dim);padding:8px 14px;font:inherit;background:var(--bg);color:var(--text);border-radius:9px;cursor:pointer}
+.experiment dl{display:flex;flex-wrap:wrap;gap:16px 26px;margin:22px 0}
+.experiment dl>div{flex:1 0 142px}
+.experiment dt,.experiment small,.travel-screens span{font-size:.9rem;color:var(--text-dim);line-height:1.5}
+.experiment dd{margin:5px 0 0;font-weight:650;font-variant-numeric:tabular-nums;font-size:clamp(1.25rem,2.1vw,1.6rem);letter-spacing:-.025em}
+.experiment dl>div:nth-child(4){flex-basis:245px}
+.experiment dl>div:nth-child(4) dd{font-size:1.12rem}
+.travel-screens>div{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.travel-screens a{display:grid;gap:12px;align-content:start}
+.travel-screens img{width:100%;height:auto;border-radius:12px;border:1px solid #8884}
+.travel-screens a:hover span{text-decoration:underline}
+@media(max-width:700px){
+ .travel-screens>div{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+ .travel-screens a{flex:0 0 min(82%,270px);scroll-snap-align:start}
+ .experiment dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:14px}
+ .experiment dl>div:nth-child(4){grid-column:1/-1}
+}

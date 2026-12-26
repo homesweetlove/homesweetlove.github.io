@@ -24,7 +24,7 @@ def check(browser, url, width, locale, scheme):
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
-    for name in ("index", "work", "resume", "cv"):
+    for name in ("index", "work", "resume", "cv", "torchclinic"):
         page.goto(f"{url}{name}.html")
         page.evaluate("document.fonts.ready")
         assert "TorchClinic" in page.locator("body").inner_text()
@@ -40,9 +40,27 @@ def check(browser, url, width, locale, scheme):
             page.wait_for_url("**/work.html#torchclinic")
             assert page.locator("#torchclinic").is_visible()
         if name == "work":
+            for selector, count, index, expected in (
+                ("#ramflow-linux", 8, 7, "86.5%"),
+                ("#semg", 6, 4, "−0.007°"),
+            ):
+                panel = page.locator(selector + " .experiment")
+                assert panel.locator("option").count() == count
+                panel.locator("select").select_option(index=index)
+                assert expected in panel.inner_text()
+                panel.screenshot(path=f"previews/{selector[1:]}-{width}.png")
+            assert page.locator(".travel-screens img").count() == 3
+            for img in page.locator(".travel-screens img").all():
+                img.scroll_into_view_if_needed()
+                img.evaluate("img => img.decode()")
+                assert img.evaluate("img => img.naturalWidth === 390")
             for lang in ("en" if locale.startswith("ko") else "ko", locale[:2]):
                 page.locator(".lang-toggle").click()
                 page.locator(f'html[lang="{lang}"]').wait_for()
+        if name == "torchclinic":
+            assert "resnet18" in page.locator("h1").inner_text()
+            assert page.locator("table").count() >= 3
+            page.screenshot(path=f"previews/cpu-{width}.png")
         if width == 1366 and name in ("resume", "cv"):
             path = f"previews/{name}.pdf"
             page.pdf(path=path, format="A4", prefer_css_page_size=True, print_background=True)
