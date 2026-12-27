@@ -12,6 +12,8 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e?style=flat-square&logo=javascript&logoColor=black)](./assets/home.js)
 [![Languages](https://img.shields.io/badge/Languages-KO%20%7C%20EN-2ea44f?style=flat-square)](./assets/i18n.js)
 
+![homesweetlove.github.io demo](docs/demo.gif)
+
 ## Live Site
 
 **https://homesweetlove.github.io/**
