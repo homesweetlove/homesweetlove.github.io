@@ -56,8 +56,8 @@ Compared large teachers with directly trained and distilled students across six 
 
 ## Certifications & badges
 
-34 AI and security credentials earned on December 26, 2026 — 30 with a public verification link. Every certificate is issued to Bonggeun Jung.
-2026년 12월 26일 하루 동안 취득한 AI·보안 수료증·배지 34종(공개 검증 링크 30종)입니다.
+44 AI and security credentials earned on December 26–27, 2026 — 38 with a public verification link. Every certificate is issued to Bonggeun Jung.
+2026년 12월 26~27일 이틀 동안 취득한 AI·보안 수료증·배지 44종(공개 검증 링크 38종)입니다.
 
 | Provider | Credential | Result | Verify |
 | --- | --- | --- | --- |
@@ -72,6 +72,14 @@ Compared large teachers with directly trained and distilled students across six 
 | AI Security University | LLM Security Fundamentals | Passed | [Verify](https://aisec.university/verify/37e8d27c-c13c-42d2-9de6-48ef523e74ee) |
 | AI Security University | Managing Your Agentic Employees | 10/10 (100%) | [Verify](https://aisec.university/verify/ef0707ab-1b4c-4454-8fd4-3a84eeb24cda) |
 | AI Security University | Introduction to AI Security | Passed | [Verify](https://aisec.university/verify/647caf16-c7e5-4210-bfce-74a9eb985b4b) |
+| AI Security University | Zero Touch API Governance | Passed | [Verify](https://aisec.university/verify/9ac62c9f-81ed-4e3c-95f5-5b853da065fa) |
+| AI Security University | AI Security for Everyone | Modules passed | [Verify](https://aisec.university/verify/f1d20914-a02e-407d-b923-b81f1a225682) |
+| IBM SkillsBuild | Cybersecurity Fundamentals | Passed | [Credly](https://www.credly.com/badges/f09d3d7c-84dd-4bc8-b5c7-b674c503949a/public_url) |
+| IBM SkillsBuild | AI Fundamentals: Foundations for Understanding AI | Passed | [Credly](https://www.credly.com/badges/885256e9-ea8c-4677-ac09-210fcba329d3/public_url) |
+| AWS Training and Certification | AWS Knowledge: Cloud Essentials | Training badge | [Credly](https://www.credly.com/badges/98eafe8e-916b-42e9-b6f0-7aa95e0a816d/public_url) |
+| AWS Training and Certification | AWS Knowledge: Serverless | Training badge | [Credly](https://www.credly.com/badges/c3e1abc0-ad82-4537-8614-4b81413081b0/public_url) |
+| AWS Training and Certification | AWS Knowledge: Security Champion | Training badge | [Credly](https://www.credly.com/badges/e543f025-37bd-44c5-9a95-6ae758b91680/public_url) |
+| AWS Training and Certification | AWS Knowledge: AI Driven Development Lifecycle Foundations | Training badge | [Credly](https://www.credly.com/badges/37400d5f-6f7c-41c3-b599-4ff8b7dc1a6b/public_url) |
 | Securiti Education | AI Security & Governance Certification | 1.5 CPE | [Verify](https://education.securiti.ai/verification/150EB4BD8-150EB271F-14AC72E80/) |
 | Neo4j GraphAcademy | Neo4j & Generative AI Certification | 50/50 (100%) | [Verify](https://graphacademy.neo4j.com/c/3a369f16-3b38-4e0b-8f97-ad083baf838c/) |
 | Neo4j GraphAcademy | Neo4j Certified Professional | 77/80 (96.3%) | [Verify](https://graphacademy.neo4j.com/c/4c14a62b-ace3-42bf-992c-b43837cd963f/) |
@@ -82,9 +90,9 @@ Compared large teachers with directly trained and distilled students across six 
 | Hugging Face | MCP Course · Unit 1: Fundamentals of MCP | 100% | [Certificate](https://huggingface.co/datasets/mcp-course/certificates/resolve/main/certificates/xxibgoasis/2026-12-26.png) |
 | Kaggle Learn | Intro to Machine Learning | 13/13 | [Certificate](https://www.kaggle.com/learn/certification/jungbongegeun/intro-to-machine-learning) |
 
-Also completed without a public link: Google Skills — Introduction to Generative AI (badge); Claude Academy — Claude Code 101, Claude Code in action, Introduction to Model Context Protocol (badges confirmed by email).
+Also completed without a public link: Google Skills — Introduction to Generative AI (badge); Claude Academy — Claude Code 101, Claude Code in action, Introduction to Model Context Protocol, Model Context Protocol: Advanced topics, Build an MCP server (badges confirmed by email).
 
-[Credly profile (6 badges)](https://www.credly.com/users/bonggeun-jung) · [OpenAI Academy wallet (11 credentials)](https://oaiacademy.credential.net/profile/bonggeunjung837823/wallet) · [Portfolio credentials page](https://homesweetlove.github.io/credentials.html)
+[Credly profile (12 badges)](https://www.credly.com/users/bonggeun-jung) · [OpenAI Academy wallet (11 credentials)](https://oaiacademy.credential.net/profile/bonggeunjung837823/wallet) · [Portfolio credentials page](https://homesweetlove.github.io/credentials.html)
 
 ## Selected competitions & benchmarks
 

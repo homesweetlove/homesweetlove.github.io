@@ -13,7 +13,7 @@ A lightweight, bilingual portfolio of verified engineering work, open-source pro
 | [Home](index.html) | Featured work, RamFlow measurement visualization, selected public projects and contact |
 | [Engineering case studies](work.html) | TorchClinic, RamFlow Linux / Windows, Test Failure Triage Agent, Luma, Subject Japan, sEMG elbow-angle research and additional public projects |
 | [Labs & tools](labs.html) | Android apps, web demos, writing tools, coursework and bilingual IT news |
-| [Credentials](credentials.html) | 34 certifications and badges (30 public verification links) and recent competitions & benchmarks |
+| [Credentials](credentials.html) | 44 certifications and badges (38 public verification links) and recent competitions & benchmarks |
 | [Resume](resume.html) · [CV](cv.html) | Concise and extended engineering background |
 | [Browser tools](tools.html) | Local-first document and text utilities |
 | [Study Notes](notes/) | Keyboard-first course notes, local browser storage, preview, PDF print, DOCX, Markdown and JSON backup |
@@ -49,6 +49,6 @@ The productivity utilities run in the browser; read their individual pages befor
 - `tools.html`, `pdf-tools.html`, `readme-generator.html` — standalone browser tools
 - `PROFILE_README.md` — snapshot of the separate [GitHub profile README](https://github.com/homesweetlove/homesweetlove)
 
-Last portfolio-content review: **December 26, 2026**.
+Last portfolio-content review: **December 27, 2026**.
 
 Study Notes stores data in localStorage on the current browser, not in GitHub. Export JSON regularly; there is no automatic cross-device sync. DOCX export preserves basic document text and headings, not embedded images or rich formatting.
