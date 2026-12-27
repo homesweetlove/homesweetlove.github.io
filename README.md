@@ -1,54 +1,106 @@
 [![English](https://img.shields.io/badge/README-English-24292f?style=for-the-badge)](./README.md) [![한국어](https://img.shields.io/badge/README-%ED%95%9C%EA%B5%AD%EC%96%B4-24292f?style=for-the-badge)](./README.ko.md)
 
-# homesweetlove.github.io
+# Bonggeun Jung — Developer Portfolio
 
-A lightweight, bilingual portfolio of verified engineering work, open-source projects, research notes and useful browser tools.
+**Bonggeun Jung's developer portfolio** at [homesweetlove.github.io](https://homesweetlove.github.io/): a bilingual (Korean/English) GitHub Pages site covering AI agents, security, systems performance and ML tooling. It is built with static HTML, CSS and vanilla JavaScript, with no build step.
 
-**Live site:** https://homesweetlove.github.io/
+[![Live Site](https://img.shields.io/badge/Live%20Site-homesweetlove.github.io-0a66c2?style=flat-square&logo=googlechrome&logoColor=white)](https://homesweetlove.github.io/)
+[![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://pages.github.com/)
+[![Portfolio checks](https://img.shields.io/github/actions/workflow/status/homesweetlove/homesweetlove.github.io/portfolio.yml?branch=main&style=flat-square&label=Portfolio%20checks)](https://github.com/homesweetlove/homesweetlove.github.io/actions/workflows/portfolio.yml)
+[![HTML](https://img.shields.io/badge/HTML-static-e34f26?style=flat-square&logo=html5&logoColor=white)](./index.html)
+[![CSS](https://img.shields.io/badge/CSS-no%20framework-1572b6?style=flat-square&logo=css3&logoColor=white)](./assets/style.css)
+[![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e?style=flat-square&logo=javascript&logoColor=black)](./assets/home.js)
+[![Languages](https://img.shields.io/badge/Languages-KO%20%7C%20EN-2ea44f?style=flat-square)](./assets/i18n.js)
 
-## Main pages
+## Live Site
 
-| Page | Contents |
+**https://homesweetlove.github.io/**
+
+| Page | What it covers |
 | --- | --- |
-| [Home](index.html) | Featured work, RamFlow measurement visualization, selected public projects and contact |
-| [Engineering case studies](work.html) | TorchClinic, RamFlow Linux / Windows, Test Failure Triage Agent, Luma, Subject Japan, sEMG elbow-angle research and additional public projects |
-| [Labs & tools](labs.html) | Android apps, web demos, writing tools, coursework and bilingual IT news |
-| [Credentials](credentials.html) | 44 certifications and badges (38 public verification links) and recent competitions & benchmarks |
-| [Resume](resume.html) · [CV](cv.html) | Concise and extended engineering background |
-| [Browser tools](tools.html) | Local-first document and text utilities |
-| [Study Notes](notes/) | Keyboard-first course notes, local browser storage, preview, PDF print, DOCX, Markdown and JSON backup |
+| [Home](https://homesweetlove.github.io/) | Featured engineering case studies, RamFlow measurement chart, other public projects, credentials and contact |
+| [Engineering case studies](https://homesweetlove.github.io/work.html) | TorchClinic, RamFlow Linux, RamFlow Windows, sEMG elbow-angle research, Test Failure Triage Agent, Luma, Subject Japan |
+| [Labs & tools](https://homesweetlove.github.io/labs.html) | Android apps, web demos, browser productivity tools, coursework and bilingual IT news |
+| [Credentials](https://homesweetlove.github.io/credentials.html) | 44 AI and security certificates and badges (38 with public verification links), plus recent benchmarks and competitions |
+| [Resume](https://homesweetlove.github.io/resume.html) · [CV](https://homesweetlove.github.io/cv.html) | One-page resume and extended academic and engineering record |
+| [Browser tools](https://homesweetlove.github.io/tools.html) | Local-first document editor, JSON workbench, text cleanup, Unix time converter, focus timer |
+| [Study Notes](https://homesweetlove.github.io/notes/) | Keyboard-first course notes stored in the browser, with PDF, DOCX, Markdown, HTML, TXT and JSON export |
 
-## Accurate project status
+## Highlights
 
-- **[TorchClinic](work.html#torchclinic)** · PyTorch profiling, single-GB10 evidence and raw measurements
-- **[RamFlow Linux](work.html#ramflow-linux)** · 160 paired blocks across eight VM configurations
-- **[Test Failure Triage Agent](work.html#triage)** · Reproducible mock runs and trace comparison
-- **RamFlow Windows:** MIT-licensed Windows source with a reproducible, single-PC Chrome/VS Code study. Its 45–49% lower median p95 foreground latency was measured under specified synthetic contention, accompanied by a background-throughput cost.
-- **Subject Japan:** MIT-licensed source and ARM64 Android **test-signed** APK. Real-device NFC, camera, microphone and translation checks are not claimed as complete.
-- **Luma:** MIT-licensed WinUI 3/WebView2 browser **source preview**; no stable installer.
-- **YeaAnBus Open Source:** Public Android portfolio source, without private API credentials; real-device and API setup remain separate.
-- **IDEONQ Clinic:** Fictional-data-only interactive UI demo, not an operational medical system.
-- **sEMG research:** Ongoing continuous elbow-angle regression using public datasets; no unverified accuracy or robot-control claims.
+- **Systems performance** — [RamFlow Linux](https://homesweetlove.github.io/work.html#ramflow-linux) (Rust, cgroup v2) compares CPU scheduling policies over 160 paired blocks in eight VM configurations. [RamFlow Windows](https://homesweetlove.github.io/work.html#ramflow) (C# / .NET, WPF) lowers background process priority to protect the foreground app; under synthetic contention, median p95 latency on Chrome and VS Code tasks fell 45–49%, while background throughput fell about 60%.
+- **ML tooling** — [TorchClinic](https://homesweetlove.github.io/work.html#torchclinic) (Python, PyTorch) profiles per-module runtime, memory and activations. On one NVIDIA GB10 across eight architectures it detected 90% of injected bottlenecks costing at least 10% of runtime, with 0 false positives in 197 harmless cases.
+- **AI agents & security** — [Test Failure Triage Agent](https://homesweetlove.github.io/work.html#triage) (Python, Sentry) traces repeated-call failures of a mock agent and verifies the fix. The credentials page links the Sentry Agent Tracing Challenge write-up on indirect prompt injection.
+- **Research** — [sEMG elbow-angle estimation](https://homesweetlove.github.io/work.html#semg): ongoing continuous regression from surface EMG with knowledge distillation on public data from 30 participants. Development cross-validation only; independent testing is pending.
+- **Products** — [Luma](https://homesweetlove.github.io/work.html#luma), a WinUI 3 / WebView2 browser source preview, and [Subject Japan](https://homesweetlove.github.io/work.html#subject-japan), an offline-first Android travel app with a test-signed ARM64 APK.
+- **Bilingual UI** — Korean browsers get Korean and others get English; a KO/EN toggle overrides the choice (`assets/i18n.js`). Light and dark themes are supported.
+- **Search setup** — `robots.txt` allows all crawlers and points to `sitemap.xml`, which lists the home, work, labs, resume, CV and credentials pages. A Google Search Console verification file is in the root.
 
-The featured portfolio is **curated in static HTML**. It does not automatically turn every new repository into a featured case study. Some page widgets fetch public GitHub metadata when available.
+Featured projects are curated by hand in static HTML; new repositories are not added automatically. Some widgets read public GitHub metadata when it is available.
 
-## Development and deployment
+## Tech Stack
 
-This is a static GitHub Pages site using HTML, CSS and JavaScript; no site build step or server-side service is required.
+| Area | Used for |
+| --- | --- |
+| HTML, CSS, vanilla JavaScript | All pages; no framework, bundler or server-side code |
+| GitHub Pages | Hosting and deployment from `main` |
+| JetBrains Mono (Google Fonts) | Site typography |
+| Python 3.12, Playwright 1.55.0, pypdf 6.1.1 | CI checks: layout overflow, language toggle, experiment panels, resume print length |
+| GitHub Actions | `Portfolio checks` workflow on pushes and pull requests that touch HTML, assets or the check script |
 
-1. Edit `index.html`, `work.html`, `labs.html` and the appropriate `assets/*.css` or `assets/*.js` files.
-2. Check links, mobile layout, keyboard navigation and light/dark themes.
-3. Commit to `main`; the user-site repository is deployed at `https://homesweetlove.github.io/` by GitHub Pages.
+## Local Development
 
-The productivity utilities run in the browser; read their individual pages before relying on format conversion or persistent browser storage. This repository does not host the private backend of IDEONQ Clinic or any private API credentials.
+No install or build step is needed to view the site. Serve the repository root over HTTP:
 
-## Source organization
+```bash
+git clone https://github.com/homesweetlove/homesweetlove.github.io.git
+cd homesweetlove.github.io
+python -m http.server 8000
+# open http://localhost:8000/
+```
 
-- `assets/home.css`, `assets/home.js`, `assets/ramflow-chart.js` — portfolio presentation and measurements
-- `assets/style.css`, `assets/i18n.js` — shared styling and Korean/English switching
-- `tools.html`, `pdf-tools.html`, `readme-generator.html` — standalone browser tools
-- `PROFILE_README.md` — snapshot of the separate [GitHub profile README](https://github.com/homesweetlove/homesweetlove)
+Run the same browser checks as CI (requires Google Chrome, because the script launches Chromium with `channel="chrome"`):
 
-Last portfolio-content review: **December 27, 2026**.
+```bash
+python -m pip install playwright==1.55.0 pypdf==6.1.1
+python .github/scripts/check_portfolio.py
+```
 
-Study Notes stores data in localStorage on the current browser, not in GitHub. Export JSON regularly; there is no automatic cross-device sync. DOCX export preserves basic document text and headings, not embedded images or rich formatting.
+The script starts its own local server, checks `index`, `work`, `resume`, `cv` and `torchclinic` at 320, 390, 768 and 1366 px, and writes screenshots and resume/CV PDFs to `previews/`.
+
+To publish, commit to `main`. GitHub Pages serves this user-site repository at https://homesweetlove.github.io/.
+
+## Repository Structure
+
+```text
+.
+├── index.html              # Home
+├── work.html               # Engineering case studies
+├── labs.html               # Labs, apps, demos and tools index
+├── credentials.html        # Certificates, badges, benchmarks
+├── resume.html, cv.html    # Resume and CV (print to PDF)
+├── torchclinic.html        # TorchClinic CPU report
+├── tools.html              # Browser work tools
+├── pdf-tools.html          # PPTX conversion and PDF merge, in the browser
+├── readme-generator.html   # GitHub profile README generator
+├── hwp-editor.html         # HWP/HWPX editor in the browser
+├── notes/index.html        # Study Notes
+├── 404.html                # Not-found page
+├── assets/                 # CSS, JS, charts, screenshots
+│   ├── style.css, i18n.js  # Shared styles and KO/EN switching
+│   ├── home.css, home.js   # Home page
+│   └── ramflow-chart.js    # RamFlow measurement chart
+├── robots.txt, sitemap.xml # Search engine directives and sitemap
+├── previews/               # Screenshots and PDFs from CI checks
+├── .github/
+│   ├── workflows/portfolio.yml
+│   └── scripts/check_portfolio.py
+├── PROFILE_README.md       # Snapshot of the GitHub profile README
+└── README.md, README.ko.md # This file and the Korean version
+```
+
+## Contact
+
+- GitHub: [@homesweetlove](https://github.com/homesweetlove)
+- LinkedIn: [homesweetlove](https://www.linkedin.com/in/homesweetlove/)
+- Location: Seoul, South Korea
