@@ -56,8 +56,8 @@ Compared large teachers with directly trained and distilled students across six 
 
 ## Certifications & badges
 
-44 AI and security credentials earned on December 26–27, 2026 — 38 with a public verification link. Every certificate is issued to Bonggeun Jung.
-2026년 12월 26~27일 이틀 동안 취득한 AI·보안 수료증·배지 44종(공개 검증 링크 38종)입니다.
+44 AI and security credentials — 38 with a public verification link. Every certificate is issued to Bonggeun Jung.
+AI·보안 수료증·배지 44종(공개 검증 링크 38종)입니다.
 
 | Provider | Credential | Result | Verify |
 | --- | --- | --- | --- |
@@ -96,7 +96,7 @@ Also completed without a public link: Google Skills — Introduction to Generati
 
 ## Selected competitions & benchmarks
 
-Results as of December 26, 2026. · 2026년 12월 26일 기준 참가·실측 기록입니다.
+Confirmed public results. · 공개 확인된 참가·실측 기록입니다.
 
 | Benchmark | Result | Evidence |
 | --- | --- | --- |
