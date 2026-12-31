@@ -1,4 +1,12 @@
-[![English](https://img.shields.io/badge/README-English-24292f?style=for-the-badge)](./README.md) [![한국어](https://img.shields.io/badge/README-%ED%95%9C%EA%B5%AD%EC%96%B4-24292f?style=for-the-badge)](./README.ko.md)
+<p align="center">
+  <strong>English</strong> |
+  <a href="./README.ko.md">한국어</a> |
+  <a href="./README.ja.md">日本語</a> |
+  <a href="./README.zh-CN.md">简体中文</a> |
+  <a href="./README.es.md">Español</a> |
+  <a href="./README.de.md">Deutsch</a> |
+  <a href="./README.fr.md">Français</a>
+</p>
 
 # Bonggeun Jung — Developer Portfolio
 
@@ -98,7 +106,7 @@ To publish, commit to `main`. GitHub Pages serves this user-site repository at h
 │   ├── workflows/portfolio.yml
 │   └── scripts/check_portfolio.py
 ├── PROFILE_README.md       # Snapshot of the GitHub profile README
-└── README.md, README.ko.md # This file and the Korean version
+└── README.md, README.ko.md, README.ja.md, README.zh-CN.md, README.es.md, README.de.md, README.fr.md # This file and translations
 ```
 
 ## Contact
