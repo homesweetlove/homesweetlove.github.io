@@ -56,8 +56,8 @@ Compared large teachers with directly trained and distilled students across six 
 
 ## Certifications & badges
 
-44 AI and security credentials — 38 with a public verification link. Every certificate is issued to Bonggeun Jung.
-AI·보안 수료증·배지 44종(공개 검증 링크 38종)입니다.
+46 credentials — 39 with a public verification link — covering AI, security, graph data and drone licences. Every certificate is issued to Bonggeun Jung.
+AI·보안 수료증·배지와 드론 자격 46종(공개 검증 링크 39종)입니다.
 
 | Provider | Credential | Result | Verify |
 | --- | --- | --- | --- |
@@ -89,8 +89,10 @@ AI·보안 수료증·배지 44종(공개 검증 링크 38종)입니다.
 | Hugging Face | AI Agents Course · Unit 1: Fundamentals of Agents | 100% | [Certificate](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/xxibgoasis/2026-12-26.png) |
 | Hugging Face | MCP Course · Unit 1: Fundamentals of MCP | 100% | [Certificate](https://huggingface.co/datasets/mcp-course/certificates/resolve/main/certificates/xxibgoasis/2026-12-26.png) |
 | Kaggle Learn | Intro to Machine Learning | 13/13 | [Certificate](https://www.kaggle.com/learn/certification/jungbongegeun/intro-to-machine-learning) |
+| EASA · Luxembourg Directorate of Civil Aviation (DAC) | EU Drone Operator Licence — A1/A3 Open Subcategory | Online training completed · valid through Dec 31, 2031 | [Verify](https://learningzone.eurocontrol.int/ilp/customs/Reports/DACUASComp/Certificate/Validation/22491336/?key=ceb5ab727ccc4368807af7f39af42019f0821802c91f98566fd74766bfdf3449) |
+| FAA TRUST (Pilot Institute) | The Recreational UAS Safety Test | Completion certificate · token EASY29674140747 | Token only (FAA verifies on request) |
 
-Also completed without a public link: Google Skills — Introduction to Generative AI (badge); Claude Academy — Claude Code 101, Claude Code in action, Introduction to Model Context Protocol, Model Context Protocol: Advanced topics, Build an MCP server (badges confirmed by email).
+Also completed without a public link: Google Skills — Introduction to Generative AI (badge); Claude Academy — Claude Code 101, Claude Code in action, Introduction to Model Context Protocol, Model Context Protocol: Advanced topics, Build an MCP server (badges confirmed by email); FAA TRUST — The Recreational UAS Safety Test (no public lookup page; the FAA verifies the token on request).
 
 [Credly profile (12 badges)](https://www.credly.com/users/bonggeun-jung) · [OpenAI Academy wallet (11 credentials)](https://oaiacademy.credential.net/profile/bonggeunjung837823/wallet) · [Portfolio credentials page](https://homesweetlove.github.io/credentials.html)
 
