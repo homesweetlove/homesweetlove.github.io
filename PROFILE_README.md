@@ -56,8 +56,8 @@ Compared large teachers with directly trained and distilled students across six 
 
 ## Certifications & badges
 
-46 credentials — 39 with a public verification link — covering AI, security, graph data and drone licences. Every certificate is issued to Bonggeun Jung.
-AI·보안 수료증·배지와 드론 자격 46종(공개 검증 링크 39종)입니다.
+54 credentials — 46 with a public verification link — covering AI, security, data, developer certifications, industry academies and drone licences. Every certificate is issued to Bonggeun Jung.
+AI·보안 수료증·배지와 데이터·개발 자격, 산업 아카데미, 드론 자격 54종(공개 검증 링크 46종)입니다.
 
 | Provider | Credential | Result | Verify |
 | --- | --- | --- | --- |
@@ -91,8 +91,16 @@ AI·보안 수료증·배지와 드론 자격 46종(공개 검증 링크 39종)�
 | Kaggle Learn | Intro to Machine Learning | 13/13 | [Certificate](https://www.kaggle.com/learn/certification/jungbongegeun/intro-to-machine-learning) |
 | EASA · Luxembourg Directorate of Civil Aviation (DAC) | EU Drone Operator Licence — A1/A3 Open Subcategory | Online training completed · valid through Dec 31, 2031 | [Verify](https://learningzone.eurocontrol.int/ilp/customs/Reports/DACUASComp/Certificate/Validation/22491336/?key=ceb5ab727ccc4368807af7f39af42019f0821802c91f98566fd74766bfdf3449) |
 | FAA TRUST (Pilot Institute) | The Recreational UAS Safety Test | Completion certificate · token EASY29674140747 | Token only (FAA verifies on request) |
+| Starbucks Global Academy (Starbucks × Arizona State University) | ASU CA100: Starbucks Coffee Academy 100 — Honor Certificate of Completion | Quiz 7 + final 100% (24/24) | [Certificate](https://courses.starbucksglobalacademy.com/certificates/0b48a7c7751d498dac131158fd240c13) · [Badge](https://courses.starbucksglobalacademy.com/badges/assertions/7fcb7aa3-7f1e-429c-95f1-4cb9eb46ce9f/) |
+| Starbucks Global Academy (Starbucks × Arizona State University) | ASU CA300BC: Starbucks Coffee Academy 300: Brew and Craft — Honor Certificate of Completion | Final 100% | [Certificate](https://courses.starbucksglobalacademy.com/certificates/35188491cb7b468f96ccf75fe374d79f) · [Badge](https://courses.starbucksglobalacademy.com/badges/assertions/c980b983-5b7f-413b-b1e0-7d88825040c4/) |
+| Starbucks Global Academy (Starbucks × Arizona State University) | ASU CA300OF: Starbucks Coffee Academy 300: Origin & Farmer Support — Honor Certificate of Completion | Final 100% | [Certificate](https://courses.starbucksglobalacademy.com/certificates/8a73e36bc2284adeac25fa61c87b8d58) |
+| Starbucks Global Academy (Starbucks × Arizona State University) | ASU CA300RB: Starbucks Coffee Academy 300: Roast and Blend — Honor Certificate of Completion | Final 100% | [Certificate](https://courses.starbucksglobalacademy.com/certificates/c87f25b0a2b4424486c337c3bfa57227) · [Badge](https://courses.starbucksglobalacademy.com/badges/assertions/6f7db0e8-c700-4dd8-be23-df5e231accfa/) |
+| The Global Health Network × University of Oxford | Introduction to Data Management for Clinical Research Studies | Final quiz 92% (pass 80%) · credential d9cb9c30-b9dd-4094-a097-3cdb46b2c4aa | Sign-in required (no public link) |
+| Databricks Academy | Academy Accreditation — Generative AI Fundamentals | 100/100 · no expiry | [Verify](https://credentials.databricks.com/742143e3-2709-4417-a22d-ef8600ac70e4) |
+| Databricks Academy | Academy Accreditation — Databricks Fundamentals | 100/100 · no expiry | [Verify](https://credentials.databricks.com/c0254915-c003-4782-8435-3c4c2bbbbf6f) |
+| Apollo GraphQL (Apollo Odyssey) | Graph Developer – Associate Certification | Passed · does not expire | [Verify](https://www.apollographql.com/tutorials/certifications/22c385fa-b69a-4b39-afc6-90e03499efb6) |
 
-Also completed without a public link: Google Skills — Introduction to Generative AI (badge); Claude Academy — Claude Code 101, Claude Code in action, Introduction to Model Context Protocol, Model Context Protocol: Advanced topics, Build an MCP server (badges confirmed by email); FAA TRUST — The Recreational UAS Safety Test (no public lookup page; the FAA verifies the token on request).
+Also completed without a public link: Google Skills — Introduction to Generative AI (badge); Claude Academy — Claude Code 101, Claude Code in action, Introduction to Model Context Protocol, Model Context Protocol: Advanced topics, Build an MCP server (badges confirmed by email); FAA TRUST — The Recreational UAS Safety Test (no public lookup page; the FAA verifies the token on request); The Global Health Network × University of Oxford — Introduction to Data Management for Clinical Research Studies (the member page requires sign-in).
 
 [Credly profile (12 badges)](https://www.credly.com/users/bonggeun-jung) · [OpenAI Academy wallet (11 credentials)](https://oaiacademy.credential.net/profile/bonggeunjung837823/wallet) · [Portfolio credentials page](https://homesweetlove.github.io/credentials.html)
 

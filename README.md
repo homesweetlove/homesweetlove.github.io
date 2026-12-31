@@ -23,7 +23,7 @@
 | [Home](https://homesweetlove.github.io/) | Featured engineering case studies, RamFlow measurement chart, other public projects, credentials and contact |
 | [Engineering case studies](https://homesweetlove.github.io/work.html) | TorchClinic, RamFlow Linux, RamFlow Windows, sEMG elbow-angle research, Test Failure Triage Agent, Luma, Subject Japan |
 | [Labs & tools](https://homesweetlove.github.io/labs.html) | Android apps, web demos, browser productivity tools, coursework and bilingual IT news |
-| [Credentials](https://homesweetlove.github.io/credentials.html) | 46 certificates and badges — AI, security, graph data and drone licences (39 with public verification links) — plus recent benchmarks and competitions |
+| [Credentials](https://homesweetlove.github.io/credentials.html) | 54 certificates and badges — AI, security, data, developer certifications, industry academies and drone licences (46 with public verification links) — plus recent benchmarks and competitions |
 | [Resume](https://homesweetlove.github.io/resume.html) · [CV](https://homesweetlove.github.io/cv.html) | One-page resume and extended academic and engineering record |
 | [Browser tools](https://homesweetlove.github.io/tools.html) | Local-first document editor, JSON workbench, text cleanup, Unix time converter, focus timer |
 | [Study Notes](https://homesweetlove.github.io/notes/) | Keyboard-first course notes stored in the browser, with PDF, DOCX, Markdown, HTML, TXT and JSON export |
